@@ -40,7 +40,6 @@ export default function QuizPage({ lessonId, onNavigate }) {
   const [savedScore, setSavedScore] = useState(() => loadSavedScore(lesson.id));
 
   const [pulseAttention, setPulseAttention] = useState(false);
-  const [matrixOpen, setMatrixOpen] = useState(false);
   const [toast, setToast] = useState(null);
   const [confirmDialog, setConfirmDialog] = useState(null);
   const [scoreModalData, setScoreModalData] = useState(null);
@@ -66,7 +65,6 @@ export default function QuizPage({ lessonId, onNavigate }) {
       setIsSubmitted(false);
       setScoreModalData(null);
       setConfirmDialog(null);
-      setMatrixOpen(false);
       setPulseAttention(false);
       setSavedScore(loadSavedScore(targetLesson.id));
       if (message) showToast(message, 'info');
@@ -341,8 +339,8 @@ export default function QuizPage({ lessonId, onNavigate }) {
         </nav>
       </header>
 
-      {/* Centered Single-Frame Quiz */}
-      <main className="quiz-layout-wrap quiz-single-frame">
+      {/* 2-Column Quiz Layout (Card + Side Matrix) */}
+      <main className="quiz-layout-wrap">
         <section className="quiz-card-col">
           {currentQuestion && (
             <QuestionCard
@@ -354,6 +352,7 @@ export default function QuizPage({ lessonId, onNavigate }) {
               answeredCount={answeredCount}
               isMarked={markedSet.has(currentIndex)}
               isRevealed={revealedSet.has(currentIndex)}
+              keyVisible={keyVisible}
               isSubmitted={isSubmitted}
               canAdvance={canAdvanceFrom(currentIndex)}
               canJumpTo={canJumpTo}
@@ -367,9 +366,9 @@ export default function QuizPage({ lessonId, onNavigate }) {
               }}
               onToggleBookmark={() => handleToggleBookmark(currentIndex)}
               onToggleReveal={() => handleToggleReveal(currentIndex)}
+              onToggleAllKeys={handleToggleAllKeys}
               onShuffle={handleShuffle}
               onReset={handleReset}
-              onOpenMatrix={() => setMatrixOpen(true)}
               onSelectLesson={(id) => onNavigate(`/bai/${id}`)}
               onPrev={() => {
                 triggerHaptic(8);
@@ -398,30 +397,26 @@ export default function QuizPage({ lessonId, onNavigate }) {
             />
           )}
         </section>
-      </main>
 
-      <QuestionMatrix
-        visible={matrixOpen}
-        work={work}
-        answers={answers}
-        currentIndex={currentIndex}
-        markedSet={markedSet}
-        isSubmitted={isSubmitted}
-        answeredCount={answeredCount}
-        keyVisible={keyVisible}
-        canJumpTo={canJumpTo}
-        onSelectQuestion={(qi) => {
-          triggerHaptic(8);
-          return attemptNavigate(qi);
-        }}
-        onJumpNextMarked={handleJumpNextMarked}
-        onToggleAllKeys={handleToggleAllKeys}
-        onSubmit={() => {
-          triggerHaptic(12);
-          handleSubmitClick();
-        }}
-        onClose={() => setMatrixOpen(false)}
-      />
+        <QuestionMatrix
+          work={work}
+          answers={answers}
+          currentIndex={currentIndex}
+          markedSet={markedSet}
+          isSubmitted={isSubmitted}
+          answeredCount={answeredCount}
+          canJumpTo={canJumpTo}
+          onSelectQuestion={(qi) => {
+            triggerHaptic(8);
+            attemptNavigate(qi);
+          }}
+          onJumpNextMarked={handleJumpNextMarked}
+          onSubmit={() => {
+            triggerHaptic(12);
+            handleSubmitClick();
+          }}
+        />
+      </main>
 
       {/* Bottom Lesson Nav */}
       <div className="lesson-bottom-nav">

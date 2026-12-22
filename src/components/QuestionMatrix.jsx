@@ -2,25 +2,21 @@ import React, { useEffect, useRef } from 'react';
 import { hasAnswer, isCorrect } from '../utils/quizEngine.js';
 
 export default function QuestionMatrix({
-  visible,
   work,
   answers,
   currentIndex,
   markedSet,
   isSubmitted,
   answeredCount,
-  keyVisible,
   canJumpTo,
   onSelectQuestion,
   onJumpNextMarked,
-  onToggleAllKeys,
   onSubmit,
-  onClose,
 }) {
   const gridRef = useRef(null);
 
   useEffect(() => {
-    if (!visible || !gridRef.current) return;
+    if (!gridRef.current) return;
     if (currentIndex === 0) {
       gridRef.current.scrollTop = 0;
     } else {
@@ -29,18 +25,11 @@ export default function QuestionMatrix({
         btn.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
       }
     }
-  }, [visible, currentIndex]);
-
-  if (!visible) return null;
+  }, [currentIndex]);
 
   return (
-    <div
-      className="score-modal-backdrop visible"
-      onClick={(e) => {
-        if (e.target === e.currentTarget) onClose();
-      }}
-    >
-      <div className="matrix-modal-card">
+    <aside className="quiz-sidebar-col">
+      <div className="matrix-box-card">
         <div className="matrix-card-header">
           <h3 className="matrix-heading-icon">
             <svg
@@ -58,31 +47,11 @@ export default function QuestionMatrix({
               <rect x="14" y="14" width="7" height="7" rx="1" />
               <rect x="3" y="14" width="7" height="7" rx="1" />
             </svg>
-            <span>Ma trận ({answeredCount}/{work.length})</span>
+            <span>Ma Trận Câu Hỏi</span>
           </h3>
-
-          <div className="matrix-header-right">
-            <button
-              type="button"
-              className={`quiz-tool-btn matrix-allkey-btn${keyVisible ? ' active' : ''}`}
-              title="Bật/tắt đáp án toàn bộ bài"
-              onClick={onToggleAllKeys}
-            >
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-                <circle cx="12" cy="12" r="3" />
-              </svg>
-              <span>Đáp án bài</span>
-            </button>
-            <button
-              type="button"
-              className="matrix-close-btn"
-              aria-label="Đóng ma trận"
-              onClick={onClose}
-            >
-              ✕
-            </button>
-          </div>
+          <span className="matrix-status-pill">
+            {answeredCount}/{work.length} Đã xong
+          </span>
         </div>
 
         <div className="matrix-legend-row">
@@ -105,17 +74,14 @@ export default function QuestionMatrix({
             type="button"
             className="matrix-marked-bar"
             title="Chuyển nhanh tới câu đang đánh dấu"
-            onClick={() => {
-              onJumpNextMarked();
-              onClose();
-            }}
+            onClick={onJumpNextMarked}
           >
             <span>🔖 {markedSet.size} câu đánh dấu</span>
             <span>Xem câu tiếp →</span>
           </button>
         )}
 
-        <div className="matrix-grid-area matrix-modal-grid" ref={gridRef}>
+        <div className="matrix-grid-area" ref={gridRef}>
           {work.map((q, qi) => {
             const done = hasAnswer(q, answers[qi]);
             const marked = markedSet.has(qi);
@@ -134,10 +100,7 @@ export default function QuestionMatrix({
                 className={`matrix-btn${viewing ? ' viewing' : ''}${done ? ' done' : ''}${
                   marked ? ' marked' : ''
                 }${lockedFuture ? ' locked-future' : ''}${submitClass}`}
-                onClick={() => {
-                  const ok = onSelectQuestion(qi);
-                  if (ok !== false) onClose();
-                }}
+                onClick={() => onSelectQuestion(qi)}
               >
                 {qi + 1}
               </button>
@@ -148,14 +111,11 @@ export default function QuestionMatrix({
         <button
           type="button"
           className="btn-submit-action"
-          onClick={() => {
-            onClose();
-            onSubmit();
-          }}
+          onClick={onSubmit}
         >
           Nộp Bài Hoàn Thành
         </button>
       </div>
-    </div>
+    </aside>
   );
 }

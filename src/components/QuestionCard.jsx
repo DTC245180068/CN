@@ -16,6 +16,7 @@ export default function QuestionCard({
   answeredCount,
   isMarked,
   isRevealed,
+  keyVisible,
   isSubmitted,
   canAdvance,
   canJumpTo,
@@ -23,25 +24,25 @@ export default function QuestionCard({
   onChangeAnswer,
   onToggleBookmark,
   onToggleReveal,
+  onToggleAllKeys,
   onShuffle,
   onReset,
-  onOpenMatrix,
   onSelectLesson,
   onPrev,
   onNext,
   onJumpTo,
 }) {
   const [pillOpen, setPillOpen] = useState(false);
-  const [lessonMenuOpen, setLessonMenuOpen] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false);
   const [selectedPill, setSelectedPill] = useState(null);
   const [dragOverKey, setDragOverKey] = useState(null);
   const scrollBodyRef = useRef(null);
   const pillWrapRef = useRef(null);
-  const lessonWrapRef = useRef(null);
+  const toolsWrapRef = useRef(null);
 
   useEffect(() => {
     setPillOpen(false);
-    setLessonMenuOpen(false);
+    setToolsOpen(false);
     setSelectedPill(null);
     setDragOverKey(null);
     if (scrollBodyRef.current) {
@@ -54,8 +55,8 @@ export default function QuestionCard({
       if (pillWrapRef.current && !pillWrapRef.current.contains(e.target)) {
         setPillOpen(false);
       }
-      if (lessonWrapRef.current && !lessonWrapRef.current.contains(e.target)) {
-        setLessonMenuOpen(false);
+      if (toolsWrapRef.current && !toolsWrapRef.current.contains(e.target)) {
+        setToolsOpen(false);
       }
       if (!e.target.closest('.pill')) {
         setSelectedPill(null);
@@ -196,42 +197,6 @@ export default function QuestionCard({
         </div>
 
         <div className="qcard-right-tools">
-          <div className="nav-dropdown-wrap" ref={lessonWrapRef}>
-            <button
-              type="button"
-              className="quiz-tool-btn"
-              onClick={(e) => {
-                e.stopPropagation();
-                setLessonMenuOpen((o) => !o);
-              }}
-            >
-              <span>Chọn bài</span>
-              <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor">
-                <path
-                  fillRule="evenodd"
-                  d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"
-                  clipRule="evenodd"
-                />
-              </svg>
-            </button>
-            <div className={`nav-dropdown-menu${lessonMenuOpen ? ' open' : ''}`}>
-              {LESSONS.map((l) => (
-                <a
-                  key={l.id}
-                  href={`#/bai/${l.id}`}
-                  className={`dropdown-item${l.id === lessonId ? ' current' : ''}`}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    setLessonMenuOpen(false);
-                    onSelectLesson(l.id);
-                  }}
-                >
-                  {l.shortTag}: {l.shortTitle}
-                </a>
-              ))}
-            </div>
-          </div>
-
           <button
             type="button"
             className={`quiz-tool-btn btn-tool-key${isRevealed ? ' active' : ''}`}
@@ -243,50 +208,6 @@ export default function QuestionCard({
               <circle cx="12" cy="12" r="3" />
             </svg>
             <span>Đáp án</span>
-          </button>
-
-          <button
-            type="button"
-            className="quiz-tool-btn"
-            title="Đảo thứ tự câu hỏi và đáp án"
-            onClick={onShuffle}
-          >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <polyline points="16 3 21 3 21 8" />
-              <line x1="4" y1="20" x2="21" y2="3" />
-              <polyline points="21 16 21 21 16 21" />
-              <line x1="15" y1="15" x2="21" y2="21" />
-              <line x1="4" y1="4" x2="9" y2="9" />
-            </svg>
-            <span>Đảo câu</span>
-          </button>
-
-          <button
-            type="button"
-            className="quiz-tool-btn"
-            title="Làm lại bài này"
-            onClick={onReset}
-          >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
-              <path d="M21 3v5h-5" />
-            </svg>
-            <span>Làm lại</span>
-          </button>
-
-          <button
-            type="button"
-            className="quiz-tool-btn"
-            title="Mở ma trận câu hỏi"
-            onClick={onOpenMatrix}
-          >
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0d9488" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <rect x="3" y="3" width="7" height="7" rx="1" />
-              <rect x="14" y="3" width="7" height="7" rx="1" />
-              <rect x="14" y="14" width="7" height="7" rx="1" />
-              <rect x="3" y="14" width="7" height="7" rx="1" />
-            </svg>
-            <span>Ma trận ({answeredCount}/{total})</span>
           </button>
 
           <button
@@ -311,6 +232,94 @@ export default function QuestionCard({
             </svg>
             <span>{isMarked ? 'Đã đánh dấu' : 'Đánh dấu'}</span>
           </button>
+
+          <div className="nav-dropdown-wrap" ref={toolsWrapRef}>
+            <button
+              type="button"
+              className={`quiz-tool-btn btn-tool-more${toolsOpen ? ' active' : ''}`}
+              title="Chức năng khác (Chọn bài, Đáp án bài, Đảo câu, Làm lại)"
+              aria-label="Chức năng khác"
+              onClick={(e) => {
+                e.stopPropagation();
+                setToolsOpen((o) => !o);
+              }}
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="12" r="1" />
+                <circle cx="19" cy="12" r="1" />
+                <circle cx="5" cy="12" r="1" />
+              </svg>
+            </button>
+
+            {toolsOpen && (
+              <div className="card-tools-popover">
+                <button
+                  type="button"
+                  className={`popover-action-item${keyVisible ? ' active' : ''}`}
+                  onClick={() => {
+                    setToolsOpen(false);
+                    onToggleAllKeys();
+                  }}
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                  <span>{keyVisible ? 'Ẩn đáp án toàn bài' : 'Xem đáp án toàn bài'}</span>
+                </button>
+
+                <button
+                  type="button"
+                  className="popover-action-item"
+                  onClick={() => {
+                    setToolsOpen(false);
+                    onShuffle();
+                  }}
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <polyline points="16 3 21 3 21 8" />
+                    <line x1="4" y1="20" x2="21" y2="3" />
+                    <polyline points="21 16 21 21 16 21" />
+                    <line x1="15" y1="15" x2="21" y2="21" />
+                    <line x1="4" y1="4" x2="9" y2="9" />
+                  </svg>
+                  <span>Đảo câu &amp; đáp án</span>
+                </button>
+
+                <button
+                  type="button"
+                  className="popover-action-item"
+                  onClick={() => {
+                    setToolsOpen(false);
+                    onReset();
+                  }}
+                >
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+                    <path d="M21 3v5h-5" />
+                  </svg>
+                  <span>Làm lại bài</span>
+                </button>
+
+                <div className="popover-divider" />
+                <div className="popover-section-label">Chọn bài ôn</div>
+                {LESSONS.map((l) => (
+                  <a
+                    key={l.id}
+                    href={`#/bai/${l.id}`}
+                    className={`dropdown-item${l.id === lessonId ? ' current' : ''}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setToolsOpen(false);
+                      onSelectLesson(l.id);
+                    }}
+                  >
+                    {l.shortTag}: {l.shortTitle}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
         </div>
       </div>
 

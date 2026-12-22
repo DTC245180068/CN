@@ -143,12 +143,13 @@
 
 /* Main 2-column quiz layout */
 .quiz-layout-wrap {
-  max-width: 960px;
+  max-width: 1120px;
   width: 100%;
-  margin: 0 auto 24px;
+  margin: 0 auto 28px;
   padding: 0 20px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 22px;
   align-items: start;
 }
 
@@ -297,6 +298,67 @@
   padding: 6px 11px;
   font-size: 12.5px;
   gap: 5px;
+}
+
+.btn-tool-more {
+  padding: 6px 9px !important;
+}
+
+.card-tools-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 270px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.14);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 150;
+}
+
+.popover-action-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: transparent;
+  color: var(--ink-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  text-align: left;
+}
+
+.popover-action-item:hover {
+  background: var(--bg-muted);
+}
+
+.popover-action-item.active {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.popover-divider {
+  height: 1px;
+  background: var(--border-subtle);
+  margin: 4px 2px;
+}
+
+.popover-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink-light);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 4px 10px 2px;
 }
 
 .btn-card-tool {
@@ -747,47 +809,16 @@
   font-weight: 700;
 }
 
-/* Matrix Modal */
-.matrix-modal-card {
+/* Matrix Sidebar */
+.matrix-box-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: 20px;
-  box-shadow: var(--shadow-modal);
-  width: 100%;
-  max-width: 440px;
+  padding: 18px;
+  box-shadow: var(--shadow-card);
+  height: 520px;
   display: flex;
   flex-direction: column;
-}
-
-.matrix-header-right {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.matrix-allkey-btn {
-  padding: 5px 10px;
-  font-size: 12px;
-}
-
-.matrix-close-btn {
-  width: 30px;
-  height: 30px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-subtle);
-  background: var(--bg-surface);
-  color: var(--ink-muted);
-  font-size: 14px;
-  font-weight: 700;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-}
-
-.matrix-close-btn:hover {
-  background: var(--bg-muted);
-  color: var(--ink-primary);
 }
 
 .matrix-card-header {
@@ -806,12 +837,6 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-}
-
-.matrix-grid-area.matrix-modal-grid {
-  grid-template-columns: repeat(6, 1fr);
-  max-height: 290px;
-  flex: none;
 }
 
 .matrix-status-pill {
@@ -984,7 +1009,7 @@
 
 /* Lesson Bottom Nav */
 .lesson-bottom-nav {
-  max-width: 960px;
+  max-width: 1120px;
   margin: 0 auto 28px;
   padding: 0 20px;
   width: 100%;
@@ -1031,9 +1056,28 @@
 }
 
 @media (max-width: 960px) {
+  .quiz-layout-wrap {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .quiz-sidebar-col {
+    position: static;
+  }
+
   .card.quiz-card {
     height: auto;
     min-height: 440px;
+  }
+
+  .matrix-box-card {
+    height: auto;
+  }
+
+  .matrix-grid-area {
+    grid-template-columns: repeat(8, 1fr);
+    max-height: 200px;
+    flex: none;
   }
 }
 
@@ -1042,7 +1086,7 @@
     max-width: 135px;
   }
 
-  .matrix-grid-area.matrix-modal-grid {
+  .matrix-grid-area {
     grid-template-columns: repeat(5, 1fr);
   }
 
