@@ -1,0 +1,692 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "title": "Tình hình nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 được ví như:",
+    "options": [
+      "Trứng nước",
+      "Nước sôi lửa nóng",
+      "Ngàn cân treo sợi tóc",
+      "Nước sôi lửa bỏng"
+    ],
+    "answer": [
+      "Ngàn cân treo sợi tóc"
+    ]
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "title": "Chọn câu trả lời đúng và đầy đủ nhất: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh xác định nhiệm vụ trước mắt là:",
+    "options": [
+      "Diệt giặc dốt",
+      "Diệt giặc đói, diệt giặc dốt, diệt giặc ngoại xâm",
+      "Diệt giặc đói",
+      "Diệt giặc ngoại xâm"
+    ],
+    "answer": [
+      "Diệt giặc đói, diệt giặc dốt, diệt giặc ngoại xâm"
+    ]
+  },
+  {
+    "id": 3,
+    "type": "single",
+    "title": "Chỉ thị Kháng chiến kiến quốc của Ban chấp hành Trung ương Đảng ra đời năm nào?",
+    "options": [
+      "1947",
+      "1946",
+      "1945",
+      "1948"
+    ],
+    "answer": [
+      "1945"
+    ]
+  },
+  {
+    "id": 4,
+    "type": "single",
+    "title": "Để củng cố chính quyền, Nhà nước Việt Nam tổ chức cuộc bầu cử toàn quốc lần đầu tiên vào năm nào?",
+    "options": [
+      "1954",
+      "1946",
+      "1945",
+      "1975"
+    ],
+    "answer": [
+      "1946"
+    ]
+  },
+  {
+    "id": 5,
+    "type": "single",
+    "title": "Những nhiệm vụ trước mắt được Đảng xác định trong bản Chỉ thị kháng chiến kiến quốc ngày 25/11/1945 là:",
+    "options": [
+      "Củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống của nhân dân",
+      "Mở lớp học các cấp",
+      "Đánh đuổi quân Tưởng",
+      "Hòa hoãn với thực dân Pháp"
+    ],
+    "answer": [
+      "Củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống của nhân dân"
+    ]
+  },
+  {
+    "id": 6,
+    "type": "single",
+    "title": "Chọn câu trả lời đúng và đầy đủ nhất: Cách mạng Việt Nam giai đoạn từ 1945 -1947 với nội dung cơ bản của đường lối kháng chiến là:",
+    "options": [
+      "Dựa trên sức mạnh toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính",
+      "Kháng chiến trường kỳ",
+      "Lâu dài, toàn diện",
+      "Kháng chiến toàn dân"
+    ],
+    "answer": [
+      "Dựa trên sức mạnh toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính"
+    ]
+  },
+  {
+    "id": 7,
+    "type": "single",
+    "title": "Ai đã được cử làm Tư lệnh kiêm Bí thư Đảng ủy chiến dịch Điện Biên Phủ?",
+    "options": [
+      "Võ Nguyên Giáp",
+      "Phạm Văn Đồng",
+      "Nguyễn Chí Thanh",
+      "Văn Tiến Dũng"
+    ],
+    "answer": [
+      "Võ Nguyên Giáp"
+    ]
+  },
+  {
+    "id": 8,
+    "type": "single",
+    "title": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định xã hội Việt Nam gồm 3 tính chất, đó là:",
+    "options": [
+      "Phong kiến, dân tộc, dân chủ",
+      "Dân tộc, dân chủ, xã hội chủ nghĩa",
+      "Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến",
+      "Thuộc địa, dân chủ, xã hội chủ nghĩa"
+    ],
+    "answer": [
+      "Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến"
+    ]
+  },
+  {
+    "id": 9,
+    "type": "single",
+    "title": "Cuộc chiến đấu mở đầu cho cuộc kháng chiến chống Pháp của quân và dân ta tại Hà Nội diễn ra trong bao nhiêu ngày?",
+    "options": [
+      "90 ngày đêm",
+      "12 ngày đêm",
+      "30 ngày đêm",
+      "60 ngày đêm"
+    ],
+    "answer": [
+      "60 ngày đêm"
+    ]
+  },
+  {
+    "id": 10,
+    "type": "single",
+    "title": "Đại hội đại biểu toàn toàn quốc lần thứ II (2/1951), đã thông qua bản Chính cương của Đảng lao động Việt Nam do ai soạn thảo:",
+    "options": [
+      "Trường Chinh",
+      "Võ Nguyên Giáp",
+      "Lê Duẩn",
+      "Chủ tịch Hồ Chí Minh"
+    ],
+    "answer": [
+      "Trường Chinh"
+    ]
+  },
+  {
+    "id": 11,
+    "type": "single",
+    "title": "Cuộc kháng chiến chống Pháp giai đoạn 1951 -1954 nhằm giải quyết mâu thuẫn:",
+    "options": [
+      "Nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược",
+      "Giai cấp công nhân với giai cấp nông dân",
+      "Giai cấp công nhân với giai cấp tư sản",
+      "Nhân dân Việt Nam với giai cấp tư sản"
+    ],
+    "answer": [
+      "Nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược"
+    ]
+  },
+  {
+    "id": 12,
+    "type": "single",
+    "title": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định động lực của cách mạng gồm 4 giai cấp, tầng lớp đó là:",
+    "options": [
+      "Nông dân, tư sản, tiểu tư sản, địa chủ phong kiến",
+      "Công nhân, nông dân, trí thức, địa chủ phong kiến",
+      "Công nhân, trí thức, địa chủ phong kiến, tư sản",
+      "Công nhân, nông dân, tiểu tư sản, tư sản dân tộc"
+    ],
+    "answer": [
+      "Công nhân, nông dân, tiểu tư sản, tư sản dân tộc"
+    ]
+  },
+  {
+    "id": 13,
+    "type": "single",
+    "title": "Miền Bắc bắt đầu tiến lên chủ nghĩa xã hội từ năm bao nhiêu?",
+    "options": [
+      "1945",
+      "1986",
+      "1954",
+      "1975"
+    ],
+    "answer": [
+      "1954"
+    ]
+  },
+  {
+    "id": 14,
+    "type": "single",
+    "title": "Trong giai đoạn hiện nay, để bảo vệ thành quả của các cuộc cách mạng, đất nước ta cần đặt dưới sự lãnh đạo của:",
+    "options": [
+      "Nhà nước xã hội chủ nghĩa",
+      "Giai cấp nông dân",
+      "Giai cấp công nhân",
+      "Đảng Cộng sản"
+    ],
+    "answer": [
+      "Đảng Cộng sản"
+    ]
+  },
+  {
+    "id": 15,
+    "type": "single",
+    "title": "Bài học kinh nghiệm nào của Đảng trong lãnh đạo kháng chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay?",
+    "options": [
+      "Cần có tầng lớp trí thức lãnh đạo cách mạng",
+      "Phải luôn thực hiện kháng chiến trường kỳ",
+      "Đề ra đường lối đúng đắn, sáng tạo, phù hợp với thực tiễn lịch sử của cuộc kháng chiến ngay từ những ngày đầu",
+      "Cần có giai cấp nông dân lên lãnh đạo"
+    ],
+    "answer": [
+      "Đề ra đường lối đúng đắn, sáng tạo, phù hợp với thực tiễn lịch sử của cuộc kháng chiến ngay từ những ngày đầu"
+    ]
+  },
+  {
+    "id": 16,
+    "type": "single",
+    "title": "Một trong những khó khăn, thách thức đối với nước Việt Nam Dân chủ Cộng Hòa sau Cách mạng tháng Tám năm 1945 là:",
+    "options": [
+      "Khoảng 95% dân số mù chữ",
+      "Tình trạng vi phạm pháp luật, vượt biên trái phép diễn ra phổ biến",
+      "Thực dân Pháp quay trở lại xâm lược miền Bắc Việt Nam",
+      "Chủ nghĩa xã hội rơi vào khủng hoảng ở nhiều nước xã hội chủ nghĩa"
+    ],
+    "answer": [
+      "Khoảng 95% dân số mù chữ"
+    ]
+  },
+  {
+    "id": 17,
+    "type": "multi",
+    "title": "Sau 2/9/1945, nhiệm vụ lớn, quan trọng, cấp bách mà Đảng, Chính phủ và chủ tịch Hồ Chí Minh chỉ ra là (chọn 2 đáp án):",
+    "options": [
+      "Chống lại phong kiến, phản động",
+      "Chống đế quốc Mỹ",
+      "Chống giặc nội phản",
+      "Chống giặc đói, đẩy lùi nạn đói"
+    ],
+    "answer": [
+      "Chống giặc nội phản",
+      "Chống giặc đói, đẩy lùi nạn đói"
+    ]
+  },
+  {
+    "id": 18,
+    "type": "single",
+    "title": "Kẻ thù chính của Cách mạng Việt Nam được xác định trong Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945 là:",
+    "options": [
+      "Thực dân Anh xâm lược",
+      "Giặc đói và giặc dốt",
+      "Thực dân Pháp xâm lược",
+      "Tưởng giới thạch và tay sai"
+    ],
+    "answer": [
+      "Thực dân Pháp xâm lược"
+    ]
+  },
+  {
+    "id": 19,
+    "type": "single",
+    "title": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng ra hoạt động công khai và quyết định đổi tên thành:",
+    "options": [
+      "Hội nghiên cứu Chủ nghĩa Mác- Lê nin",
+      "Đảng Cộng sản Việt Nam",
+      "Đảng Cộng sản Đông Dương",
+      "Đảng Lao động Việt Nam"
+    ],
+    "answer": [
+      "Đảng Lao động Việt Nam"
+    ]
+  },
+  {
+    "id": 20,
+    "type": "single",
+    "title": "Phương châm “Đánh chắc, tiến chắc” và “đánh chắc thắng” xuất hiện trong chiến dịch nào sau đây:",
+    "options": [
+      "Chiến dịch Điện Biên Phủ",
+      "Chiến dịch Hồ Chí Minh",
+      "Chiến dịch Biên giới",
+      "Chiến dịch Việt Bắc"
+    ],
+    "answer": [
+      "Chiến dịch Điện Biên Phủ"
+    ]
+  },
+  {
+    "id": 21,
+    "type": "single",
+    "title": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định nền tảng của cách mạng là:",
+    "options": [
+      "Giai cấp nông dân, phong kiến và lao động trí óc",
+      "Giai cấp công nhân, giai cấp nông dân, lao động trí óc",
+      "Giai cấp công nhân, tầng lớp trí thức và phong kiến",
+      "Giai cấp nông dân, giai cấp tư sản, lao động trí óc"
+    ],
+    "answer": [
+      "Giai cấp công nhân, giai cấp nông dân, lao động trí óc"
+    ]
+  },
+  {
+    "id": 22,
+    "type": "single",
+    "title": "Mục tiêu của cuộc cách mạng Đông Dương năm 1945 là:",
+    "options": [
+      "Dân tộc giải phóng",
+      "Giải phóng dân cày",
+      "Giải phóng giai cấp nông dân",
+      "Xây dựng chủ nghĩa xã hội"
+    ],
+    "answer": [
+      "Dân tộc giải phóng"
+    ]
+  },
+  {
+    "id": 23,
+    "type": "single",
+    "title": "Kết quả của cuộc kháng chiến chống thực dân Pháp và can thiệp Mỹ là:",
+    "options": [
+      "Thành lập nhà nước Việt Nam dân chủ cộng hòa",
+      "Thành lập Đảng Cộng sản Việt Nam",
+      "Giải phóng hoàn toàn miền Nam",
+      "Giải phóng hoàn toàn miền Bắc"
+    ],
+    "answer": [
+      "Giải phóng hoàn toàn miền Bắc"
+    ]
+  },
+  {
+    "id": 24,
+    "type": "single",
+    "title": "Nhiệm vụ chính của cách mạng Việt Nam giai đoạn 1951-1954 là đánh đuổi:",
+    "options": [
+      "Giai cấp tư sản",
+      "Bọn phong kiến phản động",
+      "Giai cấp công nhân",
+      "Đế quốc Pháp xâm lược"
+    ],
+    "answer": [
+      "Đế quốc Pháp xâm lược"
+    ]
+  },
+  {
+    "id": 25,
+    "type": "single",
+    "title": "Những thuận lợi cơ bản của nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 là:",
+    "options": [
+      "Kinh tế ổn định",
+      "Phong trào cách mạng trong nước phát triển mạnh mẽ",
+      "Việt Nam trở thành quốc gia độc lập tự do",
+      "Hệ thống chính quyền dày dặn kinh nghiệm quản lý"
+    ],
+    "answer": [
+      "Việt Nam trở thành quốc gia độc lập tự do"
+    ]
+  },
+  {
+    "id": 26,
+    "type": "single",
+    "title": "Ngay sau khi chiến dịch Điện Biên Phủ kết thúc, Hội nghị quốc tế về chấm dứt chiến tranh ở Đông Dương đã diễn ra tại đâu:",
+    "options": [
+      "Giơnevơ",
+      "New York",
+      "Postdam",
+      "Pari"
+    ],
+    "answer": [
+      "Giơnevơ"
+    ]
+  },
+  {
+    "id": 27,
+    "type": "single",
+    "title": "Bài học kinh nghiệm nào của Đảng trong lãnh đạo khánh chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay",
+    "options": [
+      "Luôn đề cao vai trò lãnh đạo của Nhà nước",
+      "Luôn phát triển giai cấp nông dân đông đảo nhất trong xã hội",
+      "Luôn coi trọng công tác xây dựng, chỉnh đốn Đảng",
+      "Luôn đề cao vai trò lãnh đạo của giai cấp công nhân"
+    ],
+    "answer": [
+      "Luôn coi trọng công tác xây dựng, chỉnh đốn Đảng"
+    ]
+  },
+  {
+    "id": 28,
+    "type": "single",
+    "title": "Cuộc cách mạng nào đã đưa Việt Nam bước sang kỷ nguyên mới – Kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+    "options": [
+      "Cách mạng Xô viết Nghệ Tĩnh",
+      "Cách mạng giải phóng miền Nam",
+      "Cách mạng tháng Tám",
+      "Chiến dịch Điện Biên Phủ"
+    ],
+    "answer": [
+      "Cách mạng tháng Tám"
+    ]
+  },
+  {
+    "id": 29,
+    "type": "single",
+    "title": "Vận dụng kiến thức đã được học, em hãy cho biết chiến dịch nào đã đưa cuộc kháng chiến chống thực dân Pháp của nhân dân ta từ thế bị động chuyển sang thế chủ động trên chiến trường:",
+    "options": [
+      "Chiến dịch Việt Bắc",
+      "Chiến dịch Điện Biên Phủ",
+      "Chiến dịch Quang Trung",
+      "Chiến dịch Biên Giới"
+    ],
+    "answer": [
+      "Chiến dịch Biên Giới"
+    ]
+  },
+  {
+    "id": 30,
+    "type": "single",
+    "title": "Hiệp ước Trùng Khánh (Hiệp ước Hoa – Pháp) ký ngày 28/2/1946 có nội dung gì tác động đến cách mạng Việt Nam?",
+    "options": [
+      "Quân Pháp đưa quân đội ra Bắc vĩ tuyến 16 thay thế cho quân Tưởng làm nhiệm vụ giải giáp quân đội Nhật",
+      "Quân Tưởng cho 20.000 quân vào giải giáp quân đội Nhật từ vĩ tuyến 16 trở vào Nam",
+      "Đưa quân đội Pháp vào xâm chiếm Việt Nam",
+      "Quân Tưởng và quân Pháp cùng thực hiện nhiệm vụ giải giáp quân đội Nhật"
+    ],
+    "answer": [
+      "Quân Pháp đưa quân đội ra Bắc vĩ tuyến 16 thay thế cho quân Tưởng làm nhiệm vụ giải giáp quân đội Nhật"
+    ]
+  },
+  {
+    "id": 31,
+    "type": "multi",
+    "title": "Những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
+    "options": [
+      "Đảng Cộng sản Việt Nam trở thành Đảng lãnh đạo cách mạng trên cả nước",
+      "Nền kinh tế Việt Nam phát triển mạnh mẽ",
+      "Việt Nam trở thành quốc gia độc lập, tự do",
+      "Việt Nam đối diện với các giặc đói, giặc dốt và giặc ngoại xâm"
+    ],
+    "answer": [
+      "Đảng Cộng sản Việt Nam trở thành Đảng lãnh đạo cách mạng trên cả nước",
+      "Việt Nam trở thành quốc gia độc lập, tự do"
+    ]
+  },
+  {
+    "id": 32,
+    "type": "multi",
+    "title": "Mục tiêu của đường lối kháng chiến chống thực dân Pháp xâm lược từ 1945 – 1946 là (chọn 3 phương án đúng nhất):",
+    "options": [
+      "Kháng chiến lâu dài",
+      "Kháng chiến toàn dân",
+      "Kháng chiến kiên chớp nhoáng",
+      "Kháng chiến toàn diện"
+    ],
+    "answer": [
+      "Kháng chiến lâu dài",
+      "Kháng chiến toàn dân",
+      "Kháng chiến toàn diện"
+    ]
+  },
+  {
+    "id": 33,
+    "type": "multi",
+    "title": "Những khó khăn của Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
+    "options": [
+      "Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+      "Các nước trên thế giới hầu hết công nhận sự tồn tại của Nhà nước Việt Nam dân chủ cộng hòa",
+      "Việt Nam nhận được sự viện trợ và giúp đỡ của bạn bè trên thế giới",
+      "Không có nước nào ủng hộ lập trường độc lập và công nhận pháp lý của Nhà nước Việt Nam dân chủ cộng hòa"
+    ],
+    "answer": [
+      "Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+      "Không có nước nào ủng hộ lập trường độc lập và công nhận pháp lý của Nhà nước Việt Nam dân chủ cộng hòa"
+    ]
+  },
+  {
+    "id": 34,
+    "type": "multi",
+    "title": "Hãy chọn 02 đáp án đúng về kinh nghiệm nổi bật của Đảng trong lãnh đạo hai năm 1945 – 1946 (chọn 2 phương án đúng nhất):",
+    "options": [
+      "Tăng cường đại đoàn kết dân tộc, dựa vào sự ủng hộ vật chất là chính trị, tinh thần đoàn kết toàn dân",
+      "Ổn định nền văn hóa xã hội chủ nghĩa",
+      "Xây dựng nền kinh tế xã hội chủ nghĩa",
+      "Phát triển thực lực cách mạng"
+    ],
+    "answer": [
+      "Tăng cường đại đoàn kết dân tộc, dựa vào sự ủng hộ vật chất là chính trị, tinh thần đoàn kết toàn dân",
+      "Phát triển thực lực cách mạng"
+    ]
+  },
+  {
+    "id": 35,
+    "type": "multi",
+    "title": "Tình hình Việt Nam sau Cách mạng Tháng Tám năm 1945 là (chọn 2 phương án đúng nhất):",
+    "options": [
+      "Việt Nam trở thành quốc gia độc lập, tự do",
+      "Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+      "Kinh tế phát triển về mọi mặt",
+      "Nền văn hóa xã hội ngày càng ổn định và phát triển"
+    ],
+    "answer": [
+      "Việt Nam trở thành quốc gia độc lập, tự do",
+      "Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt"
+    ]
+  },
+  {
+    "id": 36,
+    "type": "multi",
+    "title": "Trong đường lối kháng chiến của Đảng ta, kháng chiến toàn diện là (chọn 2 phương án đúng nhất):",
+    "options": [
+      "Đánh địch trên mọi mặt trận",
+      "Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất, tinh thần trong nhân dân phục vụ kháng chiến",
+      "Tập trung đánh địch trên mặt trận chính trị",
+      "Động viên và đánh địch trên mặt trận ngoại giao"
+    ],
+    "answer": [
+      "Đánh địch trên mọi mặt trận",
+      "Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất, tinh thần trong nhân dân phục vụ kháng chiến"
+    ]
+  },
+  {
+    "id": 37,
+    "type": "tfset",
+    "title": "Xác định đáp án ĐÚNG/SAI trong các nhận định sau về nội dung: Năm 1945 chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là:",
+    "statements": [
+      {
+        "text": "Khẩn trương xây dựng một xã hội dân giàu nước mạnh, dân chủ, công bằng, văn minh",
+        "answer": false
+      },
+      {
+        "text": "Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm",
+        "answer": true
+      },
+      {
+        "text": "Thực hiện xây dựng đất nước theo chủ nghĩa tư bản",
+        "answer": false
+      },
+      {
+        "text": "Tiêu diệt đế quốc Mỹ xâm lược",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "type": "tfset",
+    "title": "Tìm ra đáp án ĐÚNG/SAI về những thuận lợi của Việt Nam sau cách mạng Tháng Tám năm 1945:",
+    "statements": [
+      {
+        "text": "Đảng Cộng sản trở thành Đảng cầm quyền lãnh đạo cách mạng trong cả nước",
+        "answer": true
+      },
+      {
+        "text": "Các hủ tục lạc hậu, thói hư, tật xấu, tệ nạn xã hội chưa được khắc phục",
+        "answer": false
+      },
+      {
+        "text": "Hình thành hệ thống chính quyền cách mạng với bộ máy thống nhất từ cấp trung ương đến cơ sở, ra sức phục vụ lợi ích của Tổ quốc, nhân dân",
+        "answer": true
+      },
+      {
+        "text": "Hệ thống chính quyền cách mạng mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "type": "tfset",
+    "title": "Tìm ra đáp án ĐÚNG/SAI trong nội dung đường lối kháng chiến chống thực dân Pháp:",
+    "statements": [
+      {
+        "text": "Kháng chiến dựa vào sức mình là chính",
+        "answer": true
+      },
+      {
+        "text": "Chỉ tiến hành kháng chiến trên lĩnh vực văn hóa",
+        "answer": false
+      },
+      {
+        "text": "Kêu gọi tất cả các giai cấp tham gia vào cuộc kháng chiến",
+        "answer": true
+      },
+      {
+        "text": "Tiến hành kháng chiến toàn dân, toàn diện lâu dài",
+        "answer": true
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "type": "tfset",
+    "title": "Tìm ra đáp án ĐÚNG/SAI trong nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng:",
+    "statements": [
+      {
+        "text": "Xóa bỏ cơ chế tập trung quan liêu, bao cấp",
+        "answer": false
+      },
+      {
+        "text": "Khẩn trương xây dựng, củng cố chính quyền cách mạng",
+        "answer": true
+      },
+      {
+        "text": "Chống giặc đói, đẩy lùi nạn đói là nhiệm vụ lớn, quan trọng, cấp bách lúc bấy giờ",
+        "answer": true
+      },
+      {
+        "text": "Củng cố và xây dựng Nhà nước phong kiến",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "type": "tfset",
+    "title": "Tìm ra đáp án ĐÚNG/SAI trong các nhận định về mục tiêu của cuộc kháng chiến giai đoạn 1945-1946 mà Đảng ta xác định:",
+    "statements": [
+      {
+        "text": "Đánh đổ thực dân Pháp xâm lược, giành nền độc lập, tự do, thống nhất hoàn toàn",
+        "answer": true
+      },
+      {
+        "text": "Vì nền tự do dân chủ và góp phần bảo vệ hòa bình thế giới",
+        "answer": true
+      },
+      {
+        "text": "Xây dựng chế độ Tư bản chủ nghĩa",
+        "answer": false
+      },
+      {
+        "text": "Xây dựng nền kinh tế xã hội chủ nghĩa",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "type": "drag_groups",
+    "title": "Kéo thả đáp án đúng vào cột dưới đây:",
+    "items": [
+      "- Tranh thủ chớp thời cơ thúc đẩy cuộc kháng chiến có bước nhảy vọt về chất",
+      "- Lấy thời gian là lực lượng vật chất chuyển hóa yếu thành mạnh",
+      "- Động viên toàn dân tích cực tham gia kháng chiến",
+      "- Đem toàn bộ sức dân, tài dân, lực dân"
+    ],
+    "groups": {
+      "1) Kháng chiến lâu dài": [
+        "- Tranh thủ chớp thời cơ thúc đẩy cuộc kháng chiến có bước nhảy vọt về chất",
+        "- Lấy thời gian là lực lượng vật chất chuyển hóa yếu thành mạnh"
+      ],
+      "2) Kháng chiến toàn dân": [
+        "- Động viên toàn dân tích cực tham gia kháng chiến",
+        "- Đem toàn bộ sức dân, tài dân, lực dân"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "type": "drag_groups",
+    "title": "Kéo thả đáp án đúng vào cột dưới đây:",
+    "items": [
+      "- Đem toàn bộ sức dân, tài dân, lực dân",
+      "- Động viên toàn dân tích cực tham gia kháng chiến",
+      "- Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất và tinh thần",
+      "- Đánh địch trên mọi lĩnh vực không chỉ bằng quân sự mà cả chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao"
+    ],
+    "groups": {
+      "1) Kháng chiến toàn dân": [
+        "- Đem toàn bộ sức dân, tài dân, lực dân",
+        "- Động viên toàn dân tích cực tham gia kháng chiến"
+      ],
+      "2) Kháng chiến toàn diện": [
+        "- Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất và tinh thần",
+        "- Đánh địch trên mọi lĩnh vực không chỉ bằng quân sự mà cả chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "type": "drag_groups",
+    "title": "Kéo thả đáp án đúng vào cột dưới đây:",
+    "items": [
+      "- Lập hũ gạo tiết kiệm",
+      "- Tăng gia sản xuất ngay",
+      "- Toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn hủ tục, thói quen cũ",
+      "- Phát động phong trào bình dân học vụ"
+    ],
+    "groups": {
+      "Chống giặc đói, đẩy lùi nạn đói:": [
+        "- Lập hũ gạo tiết kiệm",
+        "- Tăng gia sản xuất ngay"
+      ],
+      "Chống giặc dốt, xóa nạn mù chữ:": [
+        "- Toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn hủ tục, thói quen cũ",
+        "- Phát động phong trào bình dân học vụ"
+      ]
+    }
+  }
+]

@@ -1,0 +1,625 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "title": "Chọn khẳng định đúng:",
+    "options": [
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án Nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Lời kêu gọi của Đảng",
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án Nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Chỉ thị của Đảng",
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Cương lĩnh của Đảng",
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án Nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Nghị quyết của Đảng"
+    ],
+    "answer": [
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Cương lĩnh của Đảng"
+    ]
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương khẳng định: nhiệm vụ cốt yếu của cách mạng tư sản dân quyền là gì?",
+    "options": [
+      "Đánh đổ đế quốc Pháp, giành độc lập dân tộc; Đánh đổ giai cấp địa chủ phong kiến, đem lại ruộng đất cho nông dân và phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội",
+      "Đánh đổ đế quốc Mỹ, giành độc lập dân tộc",
+      "Đánh đổ triều đình phong kiến nhà Trần, đem lại ruộng đất cho nông dân",
+      "Đánh đổ đế quốc Pháp, làm cho Đông Dương hoàn toàn độc lập và đánh đổ giai cấp địa chủ phong kiến, đem lại ruộng đất cho nông dân"
+    ],
+    "answer": [
+      "Đánh đổ đế quốc Pháp, làm cho Đông Dương hoàn toàn độc lập và đánh đổ giai cấp địa chủ phong kiến, đem lại ruộng đất cho nông dân"
+    ]
+  },
+  {
+    "id": 3,
+    "type": "single",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương khẳng định: động lực chính của cách mạng tư sản dân quyền là gì?",
+    "options": [
+      "Tất cả các giai cấp, tầng lớp trong xã hội Việt Nam",
+      "Nhân dân Việt Nam, trừ bộ phận là tay sai của thực dân Pháp",
+      "Giai cấp vô sản và giai cấp nông dân",
+      "Liên minh công nhân, nông dân và trí thức"
+    ],
+    "answer": [
+      "Giai cấp vô sản và giai cấp nông dân"
+    ]
+  },
+  {
+    "id": 4,
+    "type": "single",
+    "title": "Cuộc họp Hội nghị của Ban Chấp hành Trung ương Đảng ngày 26/7/1936 xác định nhiệm vụ trước mắt của cách mạng Đông Dương là gì?",
+    "options": [
+      "Chống phong kiến, giành ruộng đất cho dân cày",
+      "Chống phản động thuộc địa và bè lũ tay sai, giành độc lập cho dân tộc",
+      "Chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình",
+      "Chống thực dân Pháp, giành độc lập cho dân tộc"
+    ],
+    "answer": [
+      "Chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình"
+    ]
+  },
+  {
+    "id": 5,
+    "type": "single",
+    "title": "Hội nghị Trung ương Đảng (ngày 29 30/3/1938) quyết định thành lập mặt trận nào?",
+    "options": [
+      "Mặt trận thống nhất nhân dân phản đế Đông Dương",
+      "Mặt trận phản đế đồng minh Đông Dương",
+      "Mặt trận dân chủ Đông Dương",
+      "Mặt trận nhân dân phản đế Đông Dương"
+    ],
+    "answer": [
+      "Mặt trận dân chủ Đông Dương"
+    ]
+  },
+  {
+    "id": 6,
+    "type": "single",
+    "title": "Tháng 6/1945, căn cứ địa chính của cách mạng cả nước là gì?",
+    "options": [
+      "Khu giải phóng miền núi phía Bắc",
+      "Khu giải phóng Bắc Kỳ",
+      "Khu giải phóng Tây Bắc",
+      "Khu giải phóng Việt Bắc"
+    ],
+    "answer": [
+      "Khu giải phóng Việt Bắc"
+    ]
+  },
+  {
+    "id": 7,
+    "type": "single",
+    "title": "Chọn nội dung có trong Hội nghị Trung ương 8 (tháng 5/1941) của Đảng:",
+    "options": [
+      "Nhiệm vụ trước mắt của cách mạng là giành ruộng đất cho dân cày, tạm gác nhiệm vụ giải phóng dân tộc",
+      "Nhiệm vụ trước mắt của cách mạng: thực hiện đồng thời 2 nhiệm vụ là giải phóng dân tộc và giành ruộng đất cho dân cày",
+      "Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng tư sản dân quyền, có tính chất thổ địa và phản đế",
+      "Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc, hoãn cách mạng ruộng đất"
+    ],
+    "answer": [
+      "Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc, hoãn cách mạng ruộng đất"
+    ]
+  },
+  {
+    "id": 8,
+    "type": "single",
+    "title": "Thời cơ cách mạng thực hiện Tổng khởi nghĩa (tháng 8/1945) tồn tại khi nào?",
+    "options": [
+      "Từ khi diễn ra Hội nghị Pốtxđam (tháng 7/1945) đến khi phát xít Nhật tuyên bố đầu hàng (ngày 13/8/1945)",
+      "Từ khi phát xít Nhật tuyên bố đầu hàng (ngày 13/8/1945) đến trước khi quân Đồng Minh vào Đông Dương tước khí giới quân Nhật (nửa cuối tháng 8/1945)",
+      "Từ khi phát xít Đức đầu hàng Liên Xô và Đồng minh (9/5/1945) đến khi phát xít Nhật tuyên bố đầu hàng (13/8/1945)",
+      "Từ khi diễn ra Hội nghị Pốtxđam (tháng 7/1945) đến trước khi quân Đồng Minh vào Đông Dương tước khí giới quân Nhật (nửa cuối tháng 8/1945)"
+    ],
+    "answer": [
+      "Từ khi phát xít Nhật tuyên bố đầu hàng (ngày 13/8/1945) đến trước khi quân Đồng Minh vào Đông Dương tước khí giới quân Nhật (nửa cuối tháng 8/1945)"
+    ]
+  },
+  {
+    "id": 9,
+    "type": "single",
+    "title": "Hội nghị Ban Chấp hành Trung ương Đảng (họp ngày 26/7/1936) chủ trương thành lập tổ chức nào để đấu tranh đòi quyền dân chủ?",
+    "options": [
+      "Mặt trận nhân dân phản đế",
+      "Mặt trận nông dân phản đế",
+      "Mặt trận công – nông phản đế",
+      "Mặt trận vô sản phản đế"
+    ],
+    "answer": [
+      "Mặt trận nhân dân phản đế"
+    ]
+  },
+  {
+    "id": 10,
+    "type": "single",
+    "title": "Đảng Cộng sản Đông Dương xác định mục tiêu chủ yếu trước mắt của cách mạng giai đoạn 1936 1939 là gì?",
+    "options": [
+      "Đấu tranh chống chống thực dân Pháp, chống phong kiến nhằm giải phóng dân tộc và giành ruộng đất cho nông dân",
+      "Đấu tranh chống phong kiến, giành lại ruộng đất cho dân cày",
+      "Đấu tranh chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình",
+      "Đấu tranh chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai nhằm giải phóng dân tộc"
+    ],
+    "answer": [
+      "Đấu tranh chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình"
+    ]
+  },
+  {
+    "id": 11,
+    "type": "single",
+    "title": "Sau 30 năm hoạt động ở nước ngoài, đầu năm 1941, lãnh tụ Nguyễn Ái Quốc về nước và làm việc ở đâu?",
+    "options": [
+      "Cao Bằng",
+      "Hà Giang",
+      "Lạng Sơn",
+      "Thái Nguyên"
+    ],
+    "answer": [
+      "Cao Bằng"
+    ]
+  },
+  {
+    "id": 12,
+    "type": "single",
+    "title": "Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (tháng 5/1941) xác định đối tượng của cách mạng Việt Nam là gì?",
+    "options": [
+      "Đế quốc Pháp và phát xít Nhật",
+      "Phát xít Nhật",
+      "Đế quốc Pháp, phát xít Nhật và địa chủ phong kiến tay sai",
+      "Đế quốc Pháp"
+    ],
+    "answer": [
+      "Đế quốc Pháp và phát xít Nhật"
+    ]
+  },
+  {
+    "id": 13,
+    "type": "single",
+    "title": "Tính chất của cuộc Cách mạng Tháng Tám năm 1945 là gì?",
+    "options": [
+      "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới, toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính",
+      "Là một cuộc cách mạng dân tộc dân chủ nhân dân có tính chất toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính",
+      "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới",
+      "Là một cuộc đấu tranh chính nghĩa có tính chất toàn dân, toàn diện, lâu dài"
+    ],
+    "answer": [
+      "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới"
+    ]
+  },
+  {
+    "id": 14,
+    "type": "single",
+    "title": "Liệt kê các hình thức mặt trận ở Việt Nam theo thứ tự thời gian thành lập?",
+    "options": [
+      "Mặt trận Dân chủ Đông Dương, Mặt trận Việt Minh, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam",
+      "Mặt trận Việt Minh, Mặt trận Dân chủ Đông Dương, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam",
+      "Mặt trận Liên Việt, Mặt trận Dân chủ Đông Dương, Mặt trận Việt Minh, Mặt trận Tổ quốc Việt Nam",
+      "Mặt trận Liên Việt, Mặt trận Việt Minh, Mặt trận Dân chủ Đông Dương, Mặt trận Tổ quốc Việt Nam"
+    ],
+    "answer": [
+      "Mặt trận Dân chủ Đông Dương, Mặt trận Việt Minh, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam"
+    ]
+  },
+  {
+    "id": 15,
+    "type": "single",
+    "title": "Nội dung nào sau đây không phải là giải pháp để xây dựng Đảng trong giai đoạn hiện nay?",
+    "options": [
+      "Tăng cường đổi mới nội dung, phương thức và nâng cao chất lượng công tác giáo dục chính trị, tư tưởng",
+      "Kiên định và tiếp tục nghiên cứu phát triển, vận dụng sáng tạo chủ nghĩa Mác Lênin, tư tưởng Hồ Chí Minh phù hợp thực tiễn Việt Nam",
+      "Tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược và người đứng đầu gắn với đổi mới, sắp xếp tổ chức bộ máy của hệ thống chính trị tinh gọn, hoạt động hiệu lực, hiệu quả",
+      "Hoàn thiện hệ thống pháp luật Việt Nam và cơ chế thực hiện pháp luật hiệu quả, bảo đảm nguyên tắc “thượng tôn” Hiến pháp và pháp luật"
+    ],
+    "answer": [
+      "Hoàn thiện hệ thống pháp luật Việt Nam và cơ chế thực hiện pháp luật hiệu quả, bảo đảm nguyên tắc “thượng tôn” Hiến pháp và pháp luật"
+    ]
+  },
+  {
+    "id": 16,
+    "type": "single",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10/1930) xác định mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa là:",
+    "options": [
+      "Mâu thuẫn giữa dân tộc Việt Nam và thực dân Pháp",
+      "Có 2 mâu thuẫn chủ yếu: Mâu thuẫn giữa dân tộc Việt Nam và thực dân Pháp; Mâu thuẫn giữa giai cấp nông dân và địa chủ phong kiến",
+      "Luận cương không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa",
+      "Mâu thuẫn giữa giai cấp nông dân và địa chủ phong kiến"
+    ],
+    "answer": [
+      "Luận cương không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa"
+    ]
+  },
+  {
+    "id": 17,
+    "type": "single",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10/1930) do ai soạn thảo?",
+    "options": [
+      "Lãnh tụ Nguyễn Ái Quốc",
+      "Tổng Bí thư Trần Phú",
+      "Tổng Bí thư Lê Hồng Phong",
+      "Tổng Bí thư Trường Chinh"
+    ],
+    "answer": [
+      "Tổng Bí thư Trần Phú"
+    ]
+  },
+  {
+    "id": 18,
+    "type": "single",
+    "title": "Đảng Cộng sản Đông Dương xác định đối tượng của cách mạng giai đoạn 1936 – 1939 là gì?",
+    "options": [
+      "Đế quốc xâm lược",
+      "Địa chủ phong kiến",
+      "Một bộ phận đế quốc xâm lược và tay sai",
+      "Địa chủ phong kiến và đế quốc xâm lược"
+    ],
+    "answer": [
+      "Một bộ phận đế quốc xâm lược và tay sai"
+    ]
+  },
+  {
+    "id": 19,
+    "type": "single",
+    "title": "Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (tháng 5/1941) chủ trương giải quyết vấn đề dân tộc trong khuôn khổ từng nước ở Đông Dương, thi hành chính sách nào?",
+    "options": [
+      "\"Dân tộc tự quyết\"",
+      "\"Khu vực tự quyết\"",
+      "\"Nhân dân tự quyết\"",
+      "\"Vô sản tự quyết\""
+    ],
+    "answer": [
+      "\"Dân tộc tự quyết\""
+    ]
+  },
+  {
+    "id": 20,
+    "type": "single",
+    "title": "Tại Hội nghị cán bộ Trung ương (tháng 11-1940), Ban Chấp hành Trung ương Đảng nhận định điều gì?",
+    "options": [
+      "Cách mạng phản đế và cách mạng thổ địa không thể đồng thời tiến, cách mạng phản đế làm trước, cách mạng thổ địa làm sau",
+      "Làm tư sản dân quyền cách mạng có tính chất thổ địa và phản đế, đòi tự do, dân chủ, cơm áo, hòa bình",
+      "Cách mạng phản đế và cách mạng thổ địa phải đồng thời tiến, không thể cái làm trước, cái làm sau",
+      "Cách mạng phản đế và cách mạng thổ địa không thể đồng thời tiến, cách mạng thổ địa làm trước, cách mạng phản đế làm sau"
+    ],
+    "answer": [
+      "Cách mạng phản đế và cách mạng thổ địa không thể đồng thời tiến, cách mạng phản đế làm trước, cách mạng thổ địa làm sau"
+    ]
+  },
+  {
+    "id": 21,
+    "type": "single",
+    "title": "Hội nghị toàn quốc của Đảng (họp ngày 14 – 15/8/1945 tại Tân Trào) quyết định phát động toàn dân nổi dậy tổng khởi nghĩa giành chính quyền với những nguyên tắc chỉ đạo là gì?",
+    "options": [
+      "Đánh nhanh, thắng nhanh",
+      "Tập trung, thống nhất và kịp thời",
+      "Đánh chắc, thắng chắc",
+      "Đoàn kết, quyết tâm và kịp thời"
+    ],
+    "answer": [
+      "Tập trung, thống nhất và kịp thời"
+    ]
+  },
+  {
+    "id": 22,
+    "type": "single",
+    "title": "Bài học “phải giương cao ngọn cờ độc lập dân tộc” rút ra từ cuộc Cách mạng Tháng Tám năm 1945 được thể hiện chủ yếu như thế nào trong giai đoạn hiện nay?",
+    "options": [
+      "Giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa và vận dụng cách mạng công nghiệp",
+      "Quyết tâm thực hiện hai nhiệm vụ chống chủ nghĩa tư bản và xóa bỏ tàn dư của xã hội phong kiến",
+      "Giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ độc lập dân tộc và cách mạng ruộng đất",
+      "Kết hợp chặt chẽ giữa hai nhiệm vụ xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa"
+    ],
+    "answer": [
+      "Kết hợp chặt chẽ giữa hai nhiệm vụ xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa"
+    ]
+  },
+  {
+    "id": 23,
+    "type": "single",
+    "title": "Hội nghị lần thứ nhất của Ban Chấp hành Trung ương Đảng (tháng 10/1930) quyết định đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương là do:",
+    "options": [
+      "Phạm vi Đảng rộng rãi hơn và vô sản An Nam, Cao Miên, Lào cần phải liên hệ mật thiết với nhau",
+      "Thành lập một Đảng mới ra đời để tăng cường tổ chức lãnh đạo cuộc đấu tranh của khu vực Đông Dương",
+      "An Nam, Cao Miên và Lào tuy tiếng nói, phong tục khác nhau nhưng có nét tương đồng về kinh tế và chính trị, kỳ thực chỉ thành một dân tộc mà thôi",
+      "Theo yêu cầu của Tổng Bí thư Trần Phú"
+    ],
+    "answer": [
+      "Phạm vi Đảng rộng rãi hơn và vô sản An Nam, Cao Miên, Lào cần phải liên hệ mật thiết với nhau"
+    ]
+  },
+  {
+    "id": 24,
+    "type": "single",
+    "title": "Điều kiện nào tạo ra khả năng đấu tranh công khai, hợp pháp cho phong trào cách mạng Đông Dương giai đoạn 1936 – 1939?",
+    "options": [
+      "Đảng Cộng sản Đông Dương lãnh đạo",
+      "Sự xuất hiện của chủ nghĩa phát xít và nguy cơ chiến tranh thế giới",
+      "Mặt trận Nhân dân Pháp lên cầm quyền",
+      "Chủ trương chuyển hướng chiến lược cách mạng thế giới của Quốc tế Cộng sản"
+    ],
+    "answer": [
+      "Mặt trận Nhân dân Pháp lên cầm quyền"
+    ]
+  },
+  {
+    "id": 25,
+    "type": "single",
+    "title": "Chính phủ Mặt trận nhân dân Pháp ra đời (năm 1936) tác động như thế nào đến điều kiện cách mạng ở Đông Dương?",
+    "options": [
+      "Tạo không khí chính trị thuận lợi cho cuộc đấu tranh đòi các quyền tự do, dân chủ, cải thiện đời sống của nhân dân các nước Đông Dương",
+      "Thúc đẩy mâu thuẫn trở nên gay gắt giữa nhân dân Pháp và nhân dân ở Đông Dương",
+      "Tạo điều kiện chín muồi cho cuộc đấu tranh giải phóng dân tộc ở các nước Đông Dương",
+      "Tăng cường áp bức chính trị và bóc lột kinh tế đối với nhân dân các nước Đông Dương"
+    ],
+    "answer": [
+      "Tạo không khí chính trị thuận lợi cho cuộc đấu tranh đòi các quyền tự do, dân chủ, cải thiện đời sống của nhân dân các nước Đông Dương"
+    ]
+  },
+  {
+    "id": 26,
+    "type": "single",
+    "title": "Hội nghị Ban Chấp hành Trung ương Đảng (tháng 11/1939) chủ trương thành lập Mặt trận dân tộc thống nhất phản đế Đông Dương nhằm mục đích gì?",
+    "options": [
+      "Tập hợp các giai cấp, tầng lớp trong xã hội Việt Nam đấu tranh đánh đổ đế quốc Pháp và tay sai, giành độc lập cho dân tộc, giành ruộng đất cho nông dân",
+      "Tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước ở Đông Dương đấu tranh đánh đổ đế quốc Pháp và tay sai, giành lại độc lập hoàn toàn cho các dân tộc Đông Dương",
+      "Tập hợp các giai cấp, tầng lớp trong xã hội Việt Nam đấu tranh đánh đổ đế quốc Pháp và tay sai, giành độc lập cho dân tộc",
+      "Tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước trong khu vực Đông Dương đấu tranh đánh đổ đế quốc phát xít Pháp Nhật, giành độc lập hoàn toàn cho các dân tộc Đông Dương"
+    ],
+    "answer": [
+      "Tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước ở Đông Dương đấu tranh đánh đổ đế quốc Pháp và tay sai, giành lại độc lập hoàn toàn cho các dân tộc Đông Dương"
+    ]
+  },
+  {
+    "id": 27,
+    "type": "single",
+    "title": "Phát huy bài học kinh nghiệm của Đảng Cộng sản Việt Nam về xây dựng lực lượng trong Cách mạng Tháng Tám năm 1945 được thể hiện chủ yếu như thế nào trong giai đoạn hiện nay?",
+    "options": [
+      "Xây dựng, hoàn thiện hệ thống pháp luật",
+      "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+      "Xây dựng, hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+      "Nâng cao vai trò nòng cốt chính trị của Mặt trận Tổ quốc Việt Nam"
+    ],
+    "answer": [
+      "Nâng cao vai trò nòng cốt chính trị của Mặt trận Tổ quốc Việt Nam"
+    ]
+  },
+  {
+    "id": 28,
+    "type": "single",
+    "title": "Chủ trương điều chỉnh chiến lược cách mạng của Đảng được bắt đầu từ Hội nghị nào?",
+    "options": [
+      "Hội nghị Trung ương 7 (tháng 11/1940)",
+      "Hội nghị Trung ương 8 (tháng 5/1941)",
+      "Hội nghị Trung ương 6 (tháng 11/1939)",
+      "Hội nghị Trung ương 5 (tháng 3/1938)"
+    ],
+    "answer": [
+      "Hội nghị Trung ương 6 (tháng 11/1939)"
+    ]
+  },
+  {
+    "id": 29,
+    "type": "single",
+    "title": "Để đề ra chủ trương lãnh đạo phong trào cách mạng 1936–1939, Ban Chấp hành Trung ương Đảng xác định mối quan hệ giữa nhiệm vụ phản đế và điền địa như thế nào?",
+    "options": [
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, trong đó nhiệm vụ phản đế quan trọng hơn, cần giải quyết trước.",
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, dựa vào hoàn cảnh thực tiễn để lựa chọn nhiệm vụ nào quan trọng hơn mà giải quyết trước.",
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, trong đó nhiệm vụ điền địa quan trọng hơn, cần giải quyết trước.",
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau và có tầm quan trọng ngang nhau."
+    ],
+    "answer": [
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, dựa vào hoàn cảnh thực tiễn để lựa chọn nhiệm vụ nào quan trọng hơn mà giải quyết trước."
+    ]
+  },
+  {
+    "id": 30,
+    "type": "single",
+    "title": "Ngay sau khi Cách mạng Tháng Tám năm 1945 thành công, đã thành lập chính quyền nhà nước nào sau đây?",
+    "options": [
+      "Chính quyền nhà nước theo hình thức Xô viết.",
+      "Chính quyền nhà nước chuyên chính vô sản.",
+      "Chính quyền nhà nước quân chủ lập hiến.",
+      "Chính quyền nhà nước dân chủ nhân dân."
+    ],
+    "answer": [
+      "Chính quyền nhà nước dân chủ nhân dân."
+    ]
+  },
+  {
+    "id": 31,
+    "type": "multi",
+    "title": "Đại hội đại biểu lần thứ nhất của Đảng (tháng 3/1935) xác định nhiệm vụ trước mắt của cách mạng là: (Chọn 3 đáp án đúng)",
+    "options": [
+      "Mở rộng tuyên truyền chống đế quốc, chống chiến tranh.",
+      "Đẩy mạnh cuộc vận động tập hợp quần chúng.",
+      "Thực hiện cải cách ruộng đất.",
+      "Củng cố và phát triển Đảng."
+    ],
+    "answer": [
+      "Mở rộng tuyên truyền chống đế quốc, chống chiến tranh.",
+      "Đẩy mạnh cuộc vận động tập hợp quần chúng.",
+      "Củng cố và phát triển Đảng."
+    ]
+  },
+  {
+    "id": 32,
+    "type": "multi",
+    "title": "Các tổ chức mặt trận được thành lập để tập hợp, đoàn kết các giai cấp, tầng lớp dân tộc là: (Chọn 2 đáp án đúng)",
+    "options": [
+      "Tân Việt cách mạng Đảng (tháng 7/1928).",
+      "Hội Phản đế đồng minh (tháng 11/1930).",
+      "Việt Nam Quốc dân Đảng (tháng 12/1927).",
+      "Việt Minh (tháng 5/1941)."
+    ],
+    "answer": [
+      "Hội Phản đế đồng minh (tháng 11/1930).",
+      "Việt Minh (tháng 5/1941)."
+    ]
+  },
+  {
+    "id": 33,
+    "type": "multi",
+    "title": "Những hạn chế của Luận cương chính trị (tháng 10/1930) là: (Chọn 3 đáp án đúng)",
+    "options": [
+      "Không đề ra được một chiến lược liên minh dân tộc và giai cấp rộng rãi.",
+      "Không vạch ra được điều kiện cốt yếu cho sự thắng lợi của cách mạng ở Đông Dương là cần phải có một Đảng Cộng sản lãnh đạo.",
+      "Không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa.",
+      "Không nhấn mạnh nhiệm vụ giải phóng dân tộc."
+    ],
+    "answer": [
+      "Không đề ra được một chiến lược liên minh dân tộc và giai cấp rộng rãi.",
+      "Không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa.",
+      "Không nhấn mạnh nhiệm vụ giải phóng dân tộc."
+    ]
+  },
+  {
+    "id": 34,
+    "type": "multi",
+    "title": "Ý nghĩa lịch sử của Cao trào cách mạng 1930–1931 đối với cách mạng Việt Nam là: (Chọn 2 đáp án đúng)",
+    "options": [
+      "Khẳng định trong thực tế năng lực lãnh đạo cách mạng của Đảng Cộng sản Việt Nam.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về kết hợp hai nhiệm vụ phản đế và phản phong.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về thực hiện liên minh công nông dưới sự lãnh đạo của giai cấp nông dân.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về thực hiện chiến tranh nhân dân"
+    ],
+    "answer": [
+      "Khẳng định trong thực tế năng lực lãnh đạo cách mạng của Đảng Cộng sản Việt Nam.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về kết hợp hai nhiệm vụ phản đế và phản phong."
+    ]
+  },
+  {
+    "id": 35,
+    "type": "multi",
+    "title": "Luận cương chính trị (10/1930) xác định nhiệm vụ cốt yếu của cách mạng tư sản dân quyền là gì? (Chọn 2 đáp án đúng)",
+    "options": [
+      "Đánh đổ đế quốc Pháp, giành độc lập hoàn toàn.",
+      "Xây dựng chủ nghĩa xã hội ngay lập tức.",
+      "Đánh đổ phong kiến và thực hiện cách mạng thổ địa triệt để.",
+      "Thực hiện công nghiệp hóa đất nước."
+    ],
+    "answer": [
+      "Đánh đổ đế quốc Pháp, giành độc lập hoàn toàn.",
+      "Đánh đổ phong kiến và thực hiện cách mạng thổ địa triệt để."
+    ]
+  },
+  {
+    "id": 36,
+    "type": "multi",
+    "title": "Luận cương chính trị (tháng 10/1930) khẳng định: (Chọn 2 đáp án đúng)",
+    "options": [
+      "Giải quyết vấn đề thổ địa là cơ sở để Đảng giành quyền lãnh đạo dân cày.",
+      "Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền.",
+      "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+      "Cách mạng phản đế và cách mạng thổ địa phải đồng thời tiến, không thể cái làm trước, cái làm sau."
+    ],
+    "answer": [
+      "Giải quyết vấn đề thổ địa là cơ sở để Đảng giành quyền lãnh đạo dân cày.",
+      "Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền."
+    ]
+  },
+  {
+    "id": 37,
+    "type": "multi",
+    "title": "Hội nghị Trung ương Đảng (29–30/3/1938) quyết định những nội dung nào? (Chọn 2 đáp án đúng)",
+    "options": [
+      "Bầu đồng chí Trường Chinh làm Tổng Bí thư của Đảng.",
+      "Bầu đồng chí Nguyễn Văn Cừ làm Tổng Bí thư của Đảng.",
+      "Lập Mặt trận Việt Minh để tập hợp rộng rãi lực lượng, phát triển phong trào.",
+      "Lập Mặt trận Dân chủ Đông Dương để tập hợp rộng rãi lực lượng, phát triển phong trào."
+    ],
+    "answer": [
+      "Bầu đồng chí Nguyễn Văn Cừ làm Tổng Bí thư của Đảng.",
+      "Lập Mặt trận Dân chủ Đông Dương để tập hợp rộng rãi lực lượng, phát triển phong trào."
+    ]
+  },
+  {
+    "id": 38,
+    "type": "multi",
+    "title": "Phong trào đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình (1936–1939) được thực hiện dưới các hình thức nào? (Chọn 3 đáp án đúng)",
+    "options": [
+      "Đấu tranh trên mặt trận báo chí.",
+      "Đấu tranh nghị trường.",
+      "Tổ chức các cuộc mít tinh để tập hợp “dân nguyện”.",
+      "Đấu tranh trên mặt trận quân sự."
+    ],
+    "answer": [
+      "Đấu tranh trên mặt trận báo chí.",
+      "Đấu tranh nghị trường.",
+      "Tổ chức các cuộc mít tinh để tập hợp “dân nguyện”."
+    ]
+  },
+  {
+    "id": 39,
+    "type": "tfset",
+    "title": "Xác định tính ĐÚNG/SAI của các khẳng định sau: Hội nghị Trung ương lần thứ nhất (10/1930) quyết định:",
+    "statements": [
+      {
+        "text": "Đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương.",
+        "answer": true
+      },
+      {
+        "text": "Đảng ra hoạt động công khai, tách thành 3 Đảng, ở Việt Nam, Đảng có tên là Đảng Lao động Việt Nam",
+        "answer": false
+      },
+      {
+        "text": "Đổi tên Đảng Cộng sản Việt Nam thành Đông Dương Cộng sản liên đoàn",
+        "answer": false
+      },
+      {
+        "text": "Đổi tên Đảng Cộng sản Việt Nam thành An Nam Cộng sản Đảng",
+        "answer": false
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "type": "drag_pairs",
+    "title": "Sắp xếp tên tác giả tương ứng với các văn kiện Đảng:",
+    "pairs": {
+      "Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930)": "Nguyễn Ái Quốc",
+      "Chung quanh vấn đề chiến sách mới (tháng 10/1936)": "Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương",
+      "Cuốn “Tờrốtxky và phản cách mạng” (tháng 5/1937)": "Hà Huy Tập",
+      "Luận cương chính trị (tháng 10/1930)": "Trần Phú"
+    }
+  },
+  {
+    "id": 41,
+    "type": "drag_pairs",
+    "title": "Lựa chọn và điền cụm từ thích hợp vào chỗ trống để hoàn thiện nội dung phương hướng chiến lược của cách mạng được Đảng xác định trong Luận cương chính trị (tháng 10/1930):",
+    "pairs": {
+      "Tính chất của cách mạng Đông Dương lúc đầu là một cuộc _____ có tính chất _____. Sau đó sẽ tiếp tục phát triển, bỏ qua thời kỳ tư bổn mà tranh đấu thẳng lên con đường xã hội chủ nghĩa": "Cách mạng tư sản dân quyền – thổ địa và phản đế"
+    },
+    "extras": [
+      "Cách mạng dân tộc dân chủ nhân dân – thổ địa và phản đế",
+      "Cách mạng tư sản dân quyền – độc lập dân tộc và phản đế",
+      "Cách mạng dân tộc dân chủ nhân dân – độc lập dân tộc và phản đế"
+    ]
+  },
+  {
+    "id": 42,
+    "type": "drag_pairs",
+    "title": "Sắp xếp các mốc thời gian tương ứng với các sự kiện đã diễn ra:",
+    "pairs": {
+      "Quốc tế Cộng sản họp Đại hội VII tại Mátxcơva (Liên Xô)": "Tháng 7/1935",
+      "Khủng hoảng kinh tế thế giới": "Từ năm 1929 đến năm 1933",
+      "Chính phủ Mặt trận nhân dân Pháp được thành lập": "Năm 1936",
+      "Mặt trận nhân dân Pháp được thành lập": "Tháng 5/1935"
+    }
+  },
+  {
+    "id": 43,
+    "type": "drag_pairs",
+    "title": "Lựa chọn và điền cụm từ thích hợp vào chỗ trống:\n“Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng. Hội nghị khẳng định: ‘Vấn đề chính là nhận định cuộc cách mạng trước mắt của Việt Nam là ___(1)___, lập ___(2)___, khẩu hiệu chính là ___(3)___, chống Nhật, chống Pháp, tranh lại độc lập; ___(4)___.”",
+    "pairs": {
+      "(1)": "Một cuộc cách mạng giải phóng dân tộc",
+      "(2)": "Mặt trận Việt Minh",
+      "(3)": "Đoàn kết toàn dân",
+      "(4)": "Hoãn cách mạng ruộng đất"
+    }
+  },
+  {
+    "id": 44,
+    "type": "drag_pairs",
+    "title": "Kéo thả thời gian tương ứng với từng sự kiện dưới đây:",
+    "pairs": {
+      "Mỹ ném bom nguyên tử xuống thành phố Hiroshima.": "Ngày 6/8/1945",
+      "Mỹ ném bom nguyên tử xuống thành phố Nagasaki.": "Ngày 9/8/1945",
+      "Chính phủ Nhật tuyên bố đầu hàng Đồng minh không điều kiện.": "Ngày 15/8/1945",
+      "Ủy ban Khởi nghĩa toàn quốc ban bố “Quân lệnh số 1”, phát đi lệnh tổng khởi nghĩa trong cả nước.": "Ngày 13/8/1945"
+    }
+  }
+]
