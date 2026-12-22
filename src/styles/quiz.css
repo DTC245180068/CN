@@ -79,13 +79,13 @@
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
-  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
   padding: 6px;
-  min-width: 280px;
+  min-width: 264px;
   display: none;
   flex-direction: column;
   gap: 2px;
-  z-index: 105;
+  z-index: 120;
 }
 
 .nav-dropdown-menu.open {
@@ -767,10 +767,32 @@
   flex-shrink: 0;
 }
 
-.matrix-heading {
-  font-size: 15px;
+.matrix-heading-icon {
+  font-size: 14.5px;
   font-weight: 800;
   color: var(--ink-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.matrix-tools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.matrix-tool-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 6px 8px;
+  font-size: 12.5px;
+}
+
+.matrix-tools-grid .nav-dropdown-wrap {
+  width: 100%;
 }
 
 .matrix-status-pill {
@@ -1039,18 +1061,6 @@
   .quiz-nav-actions.mobile-open .quiz-tool-btn {
     width: 100%;
     justify-content: flex-start;
-  }
-
-  .nav-dropdown-menu {
-    position: static;
-    box-shadow: none;
-    border: 1px solid var(--border-subtle);
-    margin-top: 4px;
-    width: 100%;
-  }
-
-  .btn-menu-mobile {
-    display: block;
   }
 
   .nav-lesson-title {
