@@ -311,125 +311,120 @@ export default function QuizPage({ lessonId, onNavigate }) {
     <div className="app-shell">
       {/* Top Navbar */}
       <header className="nav-wrapper">
-        <div className="layout-container">
-          <nav className={`nav-glass-bar${scrolled ? ' scrolled' : ''}`}>
-            <div className="nav-brand-group">
-              <a
-                href="#/"
-                className="logo-link"
-                title="Quay về trang chủ"
+        <nav className="nav-glass-bar">
+          <div className="nav-brand-group">
+            <a
+              href="#/"
+              className="logo-link"
+              title="Quay về trang chủ"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/');
+              }}
+            >
+              <div className="logo-icon-box">Đ</div>
+              <div className="logo-text-col">
+                <span className="logo-main-title">{lesson.shortTag}</span>
+                <span className="logo-sub-title">Trang chủ</span>
+              </div>
+            </a>
+            <span className="nav-lesson-title">{lesson.shortTitle}</span>
+          </div>
+
+          <div className={`quiz-nav-actions${mobileMenuOpen ? ' mobile-open' : ''}`}>
+            <a
+              href="#/"
+              className="nav-item"
+              onClick={(e) => {
+                e.preventDefault();
+                setMobileMenuOpen(false);
+                onNavigate('/');
+              }}
+            >
+              Trang chủ
+            </a>
+
+            <div className="nav-dropdown-wrap" ref={dropdownRef}>
+              <button
+                type="button"
+                className="nav-item nav-dropdown-btn"
                 onClick={(e) => {
-                  e.preventDefault();
-                  onNavigate('/');
+                  e.stopPropagation();
+                  setDropdownOpen((o) => !o);
                 }}
               >
-                <div className="logo-icon-box">Đ</div>
-                <div className="logo-text-col">
-                  <span className="logo-main-title">LSĐ - CSVN</span>
-                  <span className="logo-sub-title">Lịch Sử Đảng Cộng Sản Việt Nam</span>
-                </div>
-              </a>
-              <div className="nav-lesson-tag-wrap">
-                <span className="lesson-tag-pill">{lesson.shortTag}</span>
-                <span className="lesson-tag-name">{lesson.shortTitle}</span>
+                Chọn bài ▾
+              </button>
+              <div className={`nav-dropdown-menu${dropdownOpen ? ' open' : ''}`}>
+                {LESSONS.map((l) => (
+                  <a
+                    key={l.id}
+                    href={`#/bai/${l.id}`}
+                    className={`dropdown-item${l.id === lesson.id ? ' current' : ''}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      setDropdownOpen(false);
+                      setMobileMenuOpen(false);
+                      onNavigate(`/bai/${l.id}`);
+                    }}
+                  >
+                    {l.shortTag}: {l.shortTitle}
+                  </a>
+                ))}
               </div>
             </div>
 
-            <div className={`nav-links-pill${mobileMenuOpen ? ' mobile-open' : ''}`}>
-              <a
-                href="#/"
-                className="nav-item"
-                onClick={(e) => {
-                  e.preventDefault();
-                  setMobileMenuOpen(false);
-                  onNavigate('/');
-                }}
-              >
-                🏠 Trang chủ
-              </a>
+            <button
+              type="button"
+              className={`nav-item${keyVisible ? ' active' : ''}`}
+              onClick={() => {
+                setMobileMenuOpen(false);
+                handleToggleAllKeys();
+              }}
+            >
+              👁 Đáp án
+            </button>
 
-              <div className="nav-dropdown-wrap" ref={dropdownRef}>
-                <button
-                  type="button"
-                  className="nav-item nav-dropdown-btn active"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setDropdownOpen((o) => !o);
-                  }}
-                >
-                  📚 Chọn bài ôn ▾
-                </button>
-                <div className={`nav-dropdown-menu${dropdownOpen ? ' open' : ''}`}>
-                  {LESSONS.map((l) => (
-                    <a
-                      key={l.id}
-                      href={`#/bai/${l.id}`}
-                      className={`dropdown-item${l.id === lesson.id ? ' current' : ''}`}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        setDropdownOpen(false);
-                        setMobileMenuOpen(false);
-                        onNavigate(`/bai/${l.id}`);
-                      }}
-                    >
-                      {l.shortTag}: {l.shortTitle}
-                    </a>
-                  ))}
-                </div>
+            <button
+              type="button"
+              className="nav-item"
+              title="Đảo thứ tự câu hỏi và đáp án"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                handleShuffle();
+              }}
+            >
+              🔀 Đảo câu
+            </button>
+
+            <button
+              type="button"
+              className="nav-item"
+              onClick={() => {
+                setMobileMenuOpen(false);
+                handleReset();
+              }}
+            >
+              ↻ Làm lại
+            </button>
+          </div>
+
+          <div className="nav-right-actions">
+            {savedScore && (
+              <div className="meta-saved">
+                ✓ {savedScore.score}/{savedScore.total} ({savedScore.pct}%)
               </div>
-
-              <button
-                type="button"
-                className={`nav-item nav-btn-action${keyVisible ? ' active' : ''}`}
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  handleToggleAllKeys();
-                }}
-              >
-                👁 Đáp Án
-              </button>
-
-              <button
-                type="button"
-                className="nav-item nav-btn-action"
-                title="Đảo thứ tự câu hỏi và đáp án"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  handleShuffle();
-                }}
-              >
-                🔀 Đảo Câu
-              </button>
-
-              <button
-                type="button"
-                className="nav-item nav-btn-action"
-                onClick={() => {
-                  setMobileMenuOpen(false);
-                  handleReset();
-                }}
-              >
-                ↻ Làm Lại
-              </button>
-            </div>
-
-            <div className="nav-right-actions">
-              {savedScore && (
-                <div className="meta-saved">
-                  ✓ Đã làm: {savedScore.score}/{savedScore.total} ({savedScore.pct}%)
-                </div>
-              )}
-              <button
-                type="button"
-                className="btn-menu-mobile"
-                aria-label="Menu"
-                onClick={() => setMobileMenuOpen((o) => !o)}
-              >
-                ☰
-              </button>
-            </div>
-          </nav>
-        </div>
+            )}
+            <button
+              type="button"
+              className="btn-menu-mobile"
+              aria-label="Menu"
+              onClick={() => setMobileMenuOpen((o) => !o)}
+            >
+              ☰
+            </button>
+          </div>
+        </nav>
       </header>
 
       {/* Main 2-column quiz */}
