@@ -41,7 +41,9 @@ check('React + Vite project structure complete', () => {
   const required = [
     'package.json',
     'vite.config.js',
+    'app.html',
     'index.html',
+    '.nojekyll',
     'src/main.jsx',
     'src/App.jsx',
     'src/data/lessons.js',
@@ -127,13 +129,14 @@ for (const i of [1, 2, 3, 4, 5, 6]) {
   });
 }
 
-// 5. Verify production build output if dist exists
-if (fs.existsSync('dist/index.html')) {
-  check('Vite dist/index.html build artifact exists', () => {
-    const distHtml = fs.readFileSync('dist/index.html', 'utf8');
-    assert(distHtml.includes('<div id="root"></div>'), 'dist/index.html missing #root');
-  });
-}
+// 5. Verify production build output at root (for GitHub Pages) & dist
+check('Root index.html is compiled production bundle (no raw .jsx script)', () => {
+  const rootHtml = fs.readFileSync('index.html', 'utf8');
+  assert(rootHtml.includes('<div id="root"></div>'), 'index.html missing #root');
+  assert(!rootHtml.includes('/src/main.jsx'), 'index.html still points to raw /src/main.jsx!');
+  assert(rootHtml.includes('./assets/'), 'index.html missing relative ./assets/ bundle path');
+  assert(fs.existsSync('assets') && fs.readdirSync('assets').length >= 2, 'assets/ bundle files missing');
+});
 
 console.log('====================================');
 console.log(allPassed ? '>>> ALL TESTS PASSED SUCCESSFULLY! <<<' : '>>> SOME TESTS FAILED! <<<');

@@ -117,6 +117,16 @@ export default function HomePage({ onNavigate }) {
   useEffect(() => {
     document.title = 'Ôn Thi KTHP - Lịch Sử Đảng Cộng Sản Việt Nam 2026';
     refreshScores();
+    const hash = window.location.hash.replace(/^#/, '');
+    if (hash === 'roadmap' || hash === 'dashboard' || hash === 'guide') {
+      setTimeout(() => {
+        const el = document.getElementById(hash);
+        if (el) {
+          setActiveTab(hash);
+          el.scrollIntoView({ behavior: 'smooth' });
+        }
+      }, 60);
+    }
     window.addEventListener('pageshow', refreshScores);
     window.addEventListener('storage', refreshScores);
     return () => {
@@ -724,3 +734,4 @@ export default function HomePage({ onNavigate }) {
     </div>
   );
 }
+

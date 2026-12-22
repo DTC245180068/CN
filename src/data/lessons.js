@@ -113,3 +113,4 @@ export function getLessonById(id) {
   const num = Number(id);
   return LESSONS.find((l) => l.id === num) || null;
 }
+

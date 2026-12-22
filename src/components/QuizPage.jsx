@@ -594,3 +594,4 @@ export default function QuizPage({ lessonId, onNavigate }) {
     </div>
   );
 }
+
