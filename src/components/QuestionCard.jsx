@@ -186,16 +186,20 @@ export default function QuestionCard({
         <div className="qcard-right-tools">
           <button
             type="button"
-            className={`btn-card-tool btn-tool-key${isRevealed ? ' active' : ''}`}
+            className={`quiz-tool-btn btn-tool-key${isRevealed ? ' active' : ''}`}
             title="Kiểm tra & xem đáp án câu này"
             onClick={onToggleReveal}
           >
-            👁 <span>Đáp án</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            <span>Đáp án</span>
           </button>
 
           <button
             type="button"
-            className={`btn-card-tool btn-tool-mark${isMarked ? ' marked' : ''}${
+            className={`quiz-tool-btn btn-tool-mark${isMarked ? ' marked' : ''}${
               pulseAttention ? ' needs-action-pulse' : ''
             }`}
             title="Đánh dấu câu này để có thể chuyển qua và làm lại sau"
@@ -207,7 +211,7 @@ export default function QuestionCard({
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="2.2"
+              strokeWidth="2"
               strokeLinecap="round"
               strokeLinejoin="round"
             >

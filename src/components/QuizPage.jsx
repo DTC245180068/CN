@@ -41,6 +41,7 @@ export default function QuizPage({ lessonId, onNavigate }) {
 
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [matrixVisible, setMatrixVisible] = useState(true);
   const [scrolled, setScrolled] = useState(false);
   const [pulseAttention, setPulseAttention] = useState(false);
   const [toast, setToast] = useState(null);
@@ -333,26 +334,33 @@ export default function QuizPage({ lessonId, onNavigate }) {
           <div className={`quiz-nav-actions${mobileMenuOpen ? ' mobile-open' : ''}`}>
             <a
               href="#/"
-              className="nav-item"
+              className="quiz-tool-btn"
               onClick={(e) => {
                 e.preventDefault();
                 setMobileMenuOpen(false);
                 onNavigate('/');
               }}
             >
-              Trang chủ
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                <polyline points="9 22 9 12 15 12 15 22" />
+              </svg>
+              <span>Trang chủ</span>
             </a>
 
             <div className="nav-dropdown-wrap" ref={dropdownRef}>
               <button
                 type="button"
-                className="nav-item nav-dropdown-btn"
+                className="quiz-tool-btn"
                 onClick={(e) => {
                   e.stopPropagation();
                   setDropdownOpen((o) => !o);
                 }}
               >
-                Chọn bài ▾
+                <span>Chọn bài</span>
+                <svg width="13" height="13" viewBox="0 0 20 20" fill="currentColor">
+                  <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
+                </svg>
               </button>
               <div className={`nav-dropdown-menu${dropdownOpen ? ' open' : ''}`}>
                 {LESSONS.map((l) => (
@@ -375,36 +383,68 @@ export default function QuizPage({ lessonId, onNavigate }) {
 
             <button
               type="button"
-              className={`nav-item${keyVisible ? ' active' : ''}`}
+              className={`quiz-tool-btn${keyVisible ? ' active' : ''}`}
               onClick={() => {
                 setMobileMenuOpen(false);
                 handleToggleAllKeys();
               }}
             >
-              👁 Đáp án
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              <span>Đáp án</span>
             </button>
 
             <button
               type="button"
-              className="nav-item"
+              className="quiz-tool-btn"
               title="Đảo thứ tự câu hỏi và đáp án"
               onClick={() => {
                 setMobileMenuOpen(false);
                 handleShuffle();
               }}
             >
-              🔀 Đảo câu
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <polyline points="16 3 21 3 21 8" />
+                <line x1="4" y1="20" x2="21" y2="3" />
+                <polyline points="21 16 21 21 16 21" />
+                <line x1="15" y1="15" x2="21" y2="21" />
+                <line x1="4" y1="4" x2="9" y2="9" />
+              </svg>
+              <span>Đảo câu</span>
             </button>
 
             <button
               type="button"
-              className="nav-item"
+              className="quiz-tool-btn"
               onClick={() => {
                 setMobileMenuOpen(false);
                 handleReset();
               }}
             >
-              ↻ Làm lại
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+                <path d="M21 3v5h-5" />
+              </svg>
+              <span>Làm lại</span>
+            </button>
+
+            <button
+              type="button"
+              className={`quiz-tool-btn${matrixVisible ? ' matrix-open' : ''}`}
+              onClick={() => {
+                setMobileMenuOpen(false);
+                setMatrixVisible((v) => !v);
+              }}
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#0d9488" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+              </svg>
+              <span>Ma trận ({answeredCount}/{work.length})</span>
             </button>
           </div>
 
@@ -427,7 +467,7 @@ export default function QuizPage({ lessonId, onNavigate }) {
       </header>
 
       {/* Main 2-column quiz */}
-      <main className="quiz-layout-wrap">
+      <main className={`quiz-layout-wrap${matrixVisible ? '' : ' matrix-hidden'}`}>
         <section className="quiz-card-col">
           {currentQuestion && (
             <QuestionCard
@@ -479,24 +519,26 @@ export default function QuizPage({ lessonId, onNavigate }) {
           )}
         </section>
 
-        <QuestionMatrix
-          work={work}
-          answers={answers}
-          currentIndex={currentIndex}
-          markedSet={markedSet}
-          isSubmitted={isSubmitted}
-          answeredCount={answeredCount}
-          canJumpTo={canJumpTo}
-          onSelectQuestion={(qi) => {
-            triggerHaptic(8);
-            attemptNavigate(qi);
-          }}
-          onJumpNextMarked={handleJumpNextMarked}
-          onSubmit={() => {
-            triggerHaptic(12);
-            handleSubmitClick();
-          }}
-        />
+        {matrixVisible && (
+          <QuestionMatrix
+            work={work}
+            answers={answers}
+            currentIndex={currentIndex}
+            markedSet={markedSet}
+            isSubmitted={isSubmitted}
+            answeredCount={answeredCount}
+            canJumpTo={canJumpTo}
+            onSelectQuestion={(qi) => {
+              triggerHaptic(8);
+              attemptNavigate(qi);
+            }}
+            onJumpNextMarked={handleJumpNextMarked}
+            onSubmit={() => {
+              triggerHaptic(12);
+              handleSubmitClick();
+            }}
+          />
+        )}
       </main>
 
       {/* Bottom Lesson Nav */}
