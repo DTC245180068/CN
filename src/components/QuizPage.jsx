@@ -11,7 +11,6 @@ import {
 import QuestionCard from './QuestionCard.jsx';
 import QuestionMatrix from './QuestionMatrix.jsx';
 import { ConfirmModal, ScoreModal } from './QuizModals.jsx';
-import Footer from './Footer.jsx';
 
 function triggerHaptic(duration = 10) {
   if (typeof navigator !== 'undefined' && navigator.vibrate) {
@@ -584,8 +583,6 @@ export default function QuizPage({ lessonId, onNavigate }) {
         onRetry={() => resetSession(lesson, 'Đã làm mới bài và đảo câu hỏi + đáp án!')}
         onNavigate={onNavigate}
       />
-
-      <Footer />
     </div>
   );
 }

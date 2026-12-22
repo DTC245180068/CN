@@ -352,6 +352,7 @@ footer {
 }
 
 @media (max-width: 640px) {
+
   .layout-container,
   .nav-glass-bar {
     padding-left: 14px;

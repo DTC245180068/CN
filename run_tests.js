@@ -53,7 +53,6 @@ check('React + Vite project structure complete', () => {
     'src/components/QuestionCard.jsx',
     'src/components/QuestionMatrix.jsx',
     'src/components/QuizModals.jsx',
-    'src/components/Footer.jsx',
     'src/styles/global.css',
     'src/styles/home.css',
     'src/styles/quiz.css',
