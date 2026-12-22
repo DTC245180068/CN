@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Chủ nghĩa Xã hội Khoa học - Bài 2: Chủ nghĩa xã hội & Thời kỳ quá độ lên CNXH</title>
+    <title>Lịch sử Đảng CSVN - Bài 2: Đảng lãnh đạo đấu tranh giành chính quyền (1930 - 1945)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -297,7 +297,7 @@
       }
 
       .nav-dropdown-wrap:hover .nav-dropdown-menu,
-      .nav-dropdown-menu.open {
+      .nav-dropdown-menu.visible {
         display: flex;
       }
 
@@ -320,6 +320,15 @@
         background: #eff6ff;
         color: var(--accent-primary);
         font-weight: 700;
+      }
+
+      .dropdown-item.locked {
+        color: var(--ink-light);
+        background: #f8fafc;
+        cursor: not-allowed;
+        opacity: 0.72;
+        pointer-events: none;
+        user-select: none;
       }
 
       .nav-right-actions {
@@ -590,6 +599,7 @@
         color: var(--ink-primary);
         margin-bottom: 16px;
         flex-shrink: 0;
+        white-space: pre-line;
       }
 
       /* Options / Answers */
@@ -1226,14 +1236,12 @@
         background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
         color: #ffffff;
         border-color: transparent;
-        box-shadow: 0 4px 16px rgba(99, 102, 241, 0.3);
+        box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3);
       }
 
       .nav-bottom-primary:hover {
         color: #ffffff;
         filter: brightness(1.08);
-        transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
       }
 
       /* Modal Dialog */
@@ -1554,15 +1562,15 @@
         <nav class="nav-glass-bar" id="navbar">
           <div class="nav-brand-group">
             <a href="index.html" class="logo-link" title="Quay về trang chủ">
-              <div class="logo-icon-box">KH</div>
+              <div class="logo-icon-box">Đ</div>
               <div class="logo-text-col">
-                <span class="logo-main-title">CNXH - KH</span>
-                <span class="logo-sub-title">Chủ Nghĩa Xã Hội Khoa Học</span>
+                <span class="logo-main-title">LSĐ - CSVN</span>
+                <span class="logo-sub-title">Lịch Sử Đảng Cộng Sản Việt Nam</span>
               </div>
             </a>
             <div class="nav-lesson-tag-wrap">
               <span class="lesson-tag-pill">Bài 2</span>
-              <span class="lesson-tag-name">CNXH &amp; Thời kỳ quá độ lên CNXH</span>
+              <span class="lesson-tag-name">Đấu tranh giành chính quyền (1930 - 1945)</span>
             </div>
           </div>
 
@@ -1573,12 +1581,12 @@
                 📚 Chọn bài ôn ▾
               </button>
               <div class="nav-dropdown-menu" id="navDropdownMenu">
-                <a href="bai1.html" class="dropdown-item">Bài 1: Nhập môn &amp; Sứ mệnh GCCN</a>
-                <a href="bai2.html" class="dropdown-item current">Bài 2: CNXH &amp; Thời kỳ quá độ</a>
-                <a href="bai3.html" class="dropdown-item">Bài 3: Dân chủ XHCN &amp; Nhà nước</a>
-                <a href="bai4.html" class="dropdown-item">Bài 4: Cơ cấu XH - Giai cấp &amp; Liên minh</a>
-                <a href="bai5.html" class="dropdown-item">Bài 5: Vấn đề Dân tộc và Tôn giáo</a>
-                <a href="bai6.html" class="dropdown-item">Bài 6: Vấn đề Gia đình</a>
+                <a href="bai1.html" class="dropdown-item">Bài 1: Nhập môn &amp; Đảng ra đời (1930)</a>
+                <a href="bai2.html" class="dropdown-item current">Bài 2: Đấu tranh giành chính quyền (1930 - 1945)</a>
+                <a href="bai3.html" class="dropdown-item">Bài 3: Kháng chiến chống Pháp (1945 - 1954)</a>
+                <a href="bai4.html" class="dropdown-item">Bài 4: Kháng chiến chống Mỹ (1954 - 1975)</a>
+                <a href="bai5.html" class="dropdown-item">Bài 5: Quá độ lên CNXH (1975 - 1986)</a>
+                <a href="bai6.html" class="dropdown-item">Bài 6: Công cuộc Đổi mới (1986 - nay)</a>
               </div>
             </div>
             <button class="nav-item nav-btn-action" id="btnToggleKey" type="button">👁 Đáp Án</button>
@@ -1643,9 +1651,9 @@
     <!-- Bottom Lesson Nav -->
     <div class="lesson-bottom-nav">
       <div class="lesson-bottom-inner">
-        <a href="bai1.html" class="nav-bottom-btn">← Bài 1: Nhập môn &amp; Sứ mệnh GCCN</a>
+        <a href="bai1.html" class="nav-bottom-btn">← Bài 1: Nhập môn &amp; Đảng ra đời (1930)</a>
         <a href="index.html" class="nav-bottom-btn">📚 Danh sách 6 bài</a>
-        <a href="bai3.html" class="nav-bottom-btn nav-bottom-primary">Bài 3: Dân chủ XHCN &amp; Nhà nước →</a>
+        <a href="bai3.html" class="nav-bottom-btn nav-bottom-primary">Bài 3: Kháng chiến chống Pháp (1945 - 1954) →</a>
       </div>
     </div>
 
@@ -1655,12 +1663,12 @@
     <!-- FOOTER -->
     <footer>
       <div class="footer-inner">
-        <div class="footer-brand">Hệ Thống Ôn Thi Trắc Nghiệm KTHP - Chủ Nghĩa Xã Hội Khoa Học</div>
+        <div class="footer-brand">Hệ Thống Ôn Thi Trắc Nghiệm KTHP - Lịch Sử Đảng Cộng Sản Việt Nam</div>
         <div class="footer-sub">
           Thiết kế giao diện Xanh Xám dịu mắt &amp; tương thích hoàn hảo trên máy tính lẫn di động
         </div>
         <div class="footer-copy">
-          © 2026 Cổng Ôn Thi Trực Tuyến KTHP. Dành cho sinh viên ôn luyện học phần CNXH-KH.
+          © 2026 Cổng Ôn Thi Trực Tuyến KTHP. Dành cho sinh viên ôn luyện học phần Lịch sử Đảng Cộng sản Việt Nam.
         </div>
       </div>
     </footer>
@@ -1698,603 +1706,625 @@ const BANK = [
   {
     "id": 1,
     "type": "single",
-    "title": "Theo C. Mác và Ph. Ăngghen thì giai đoạn đầu của hình thái kinh tế – xã hội cộng sản chủ nghĩa là gì?",
+    "title": "Chọn khẳng định đúng:",
     "options": [
-      "Chủ nghĩa cộng sản",
-      "Thời kỳ quá độ",
-      "Cộng sản chủ nghĩa",
-      "Chủ nghĩa xã hội"
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án Nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Lời kêu gọi của Đảng",
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án Nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Chỉ thị của Đảng",
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Cương lĩnh của Đảng",
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án Nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Nghị quyết của Đảng"
     ],
     "answer": [
-      "Chủ nghĩa xã hội"
+      "Luận cương chính trị của Đảng Cộng sản Đông Dương, Án nghị quyết của Trung ương toàn thể Đại hội, Điều lệ Đảng (tháng 10/1930) hợp thành Cương lĩnh của Đảng"
     ]
   },
   {
     "id": 2,
     "type": "single",
-    "title": "Chủ nghĩa xã hội có mấy đặc trưng cơ bản?",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương khẳng định: nhiệm vụ cốt yếu của cách mạng tư sản dân quyền là gì?",
     "options": [
-      "8",
-      "5",
-      "6",
-      "7"
+      "Đánh đổ đế quốc Pháp, giành độc lập dân tộc; Đánh đổ giai cấp địa chủ phong kiến, đem lại ruộng đất cho nông dân và phát triển chế độ dân chủ nhân dân, gây cơ sở cho chủ nghĩa xã hội",
+      "Đánh đổ đế quốc Mỹ, giành độc lập dân tộc",
+      "Đánh đổ triều đình phong kiến nhà Trần, đem lại ruộng đất cho nông dân",
+      "Đánh đổ đế quốc Pháp, làm cho Đông Dương hoàn toàn độc lập và đánh đổ giai cấp địa chủ phong kiến, đem lại ruộng đất cho nông dân"
     ],
     "answer": [
-      "6"
+      "Đánh đổ đế quốc Pháp, làm cho Đông Dương hoàn toàn độc lập và đánh đổ giai cấp địa chủ phong kiến, đem lại ruộng đất cho nông dân"
     ]
   },
   {
     "id": 3,
     "type": "single",
-    "title": "Hình thái kinh tế – xã hội cộng sản chủ nghĩa bắt đầu và hoàn thiện khi nào?",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương khẳng định: động lực chính của cách mạng tư sản dân quyền là gì?",
     "options": [
-      "Bắt đầu từ khi Đảng Cộng sản ra đời và xây dựng xong chủ nghĩa xã hội.",
-      "Bắt đầu từ thời kỳ quá độ và hoàn thiện ở giai đoạn thấp của xã hội cộng sản.",
-      "Bắt đầu từ thời kỳ quá độ cho đến khi xây dựng xong giai đoạn cao của xã hội cộng sản.",
-      "Bắt đầu từ giai đoạn thấp của xã hội cộng sản và hoàn thiện ở giai đoạn cao của xã hội cộng sản."
+      "Tất cả các giai cấp, tầng lớp trong xã hội Việt Nam",
+      "Nhân dân Việt Nam, trừ bộ phận là tay sai của thực dân Pháp",
+      "Giai cấp vô sản và giai cấp nông dân",
+      "Liên minh công nhân, nông dân và trí thức"
     ],
     "answer": [
-      "Bắt đầu từ thời kỳ quá độ cho đến khi xây dựng xong giai đoạn cao của xã hội cộng sản."
+      "Giai cấp vô sản và giai cấp nông dân"
     ]
   },
   {
     "id": 4,
     "type": "single",
-    "title": "Đặc trưng về kinh tế của chủ nghĩa xã hội là gì?",
+    "title": "Cuộc họp Hội nghị của Ban Chấp hành Trung ương Đảng ngày 26/7/1936 xác định nhiệm vụ trước mắt của cách mạng Đông Dương là gì?",
     "options": [
-      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại.",
-      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ tư hữu về tư liệu sản xuất.",
-      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất.",
-      "Có nền kinh tế phát triển cao."
+      "Chống phong kiến, giành ruộng đất cho dân cày",
+      "Chống phản động thuộc địa và bè lũ tay sai, giành độc lập cho dân tộc",
+      "Chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình",
+      "Chống thực dân Pháp, giành độc lập cho dân tộc"
     ],
     "answer": [
-      "Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất."
+      "Chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình"
     ]
   },
   {
     "id": 5,
     "type": "single",
-    "title": "Nguyên nhân sâu xa dẫn đến sự thay thế hình thái kinh tế – xã hội tư bản chủ nghĩa bằng hình thái kinh tế – xã hội cộng sản chủ nghĩa là gì?",
+    "title": "Hội nghị Trung ương Đảng (ngày 29 30/3/1938) quyết định thành lập mặt trận nào?",
     "options": [
-      "Mâu thuẫn giữa lực lượng sản xuất mang tính xã hội hóa ngày càng cao với quan hệ sản xuất tư bản chủ nghĩa dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất chủ yếu.",
-      "Mâu thuẫn giữa phương thức sản xuất tư bản chủ nghĩa và phương thức sản xuất xã hội chủ nghĩa dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất chủ yếu.",
-      "Mâu thuẫn giữa lực lượng sản xuất và tư liệu sản xuất dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa.",
-      "Mâu thuẫn giữa các giai cấp, tầng lớp trong xã hội dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất chủ yếu."
+      "Mặt trận thống nhất nhân dân phản đế Đông Dương",
+      "Mặt trận phản đế đồng minh Đông Dương",
+      "Mặt trận dân chủ Đông Dương",
+      "Mặt trận nhân dân phản đế Đông Dương"
     ],
     "answer": [
-      "Mâu thuẫn giữa lực lượng sản xuất mang tính xã hội hóa ngày càng cao với quan hệ sản xuất tư bản chủ nghĩa dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất chủ yếu."
+      "Mặt trận dân chủ Đông Dương"
     ]
   },
   {
     "id": 6,
     "type": "single",
-    "title": "Chọn cụm từ còn thiếu điền vào dấu “…”: “Giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ … từ xã hội nọ sang xã hội kia” (C. Mác).",
+    "title": "Tháng 6/1945, căn cứ địa chính của cách mạng cả nước là gì?",
     "options": [
-      "Đột phá cách mạng",
-      "Cách mạng",
-      "Cải biến cách mạng",
-      "Quá độ"
+      "Khu giải phóng miền núi phía Bắc",
+      "Khu giải phóng Bắc Kỳ",
+      "Khu giải phóng Tây Bắc",
+      "Khu giải phóng Việt Bắc"
     ],
     "answer": [
-      "Cải biến cách mạng"
+      "Khu giải phóng Việt Bắc"
     ]
   },
   {
     "id": 7,
     "type": "single",
-    "title": "Kiểu quá độ lên chủ nghĩa xã hội ở Việt Nam là kiểu quá độ nào?",
+    "title": "Chọn nội dung có trong Hội nghị Trung ương 8 (tháng 5/1941) của Đảng:",
     "options": [
-      "Quá độ trực tiếp",
-      "Quá độ chủ quan",
-      "Quá độ khách quan",
-      "Quá độ gián tiếp"
+      "Nhiệm vụ trước mắt của cách mạng là giành ruộng đất cho dân cày, tạm gác nhiệm vụ giải phóng dân tộc",
+      "Nhiệm vụ trước mắt của cách mạng: thực hiện đồng thời 2 nhiệm vụ là giải phóng dân tộc và giành ruộng đất cho dân cày",
+      "Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng tư sản dân quyền, có tính chất thổ địa và phản đế",
+      "Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc, hoãn cách mạng ruộng đất"
     ],
     "answer": [
-      "Quá độ gián tiếp"
+      "Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc, hoãn cách mạng ruộng đất"
     ]
   },
   {
     "id": 8,
     "type": "single",
-    "title": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (Bổ sung và phát triển năm 2011) được Đảng ta thông qua ở Đại hội lần thứ mấy?",
+    "title": "Thời cơ cách mạng thực hiện Tổng khởi nghĩa (tháng 8/1945) tồn tại khi nào?",
     "options": [
-      "Đại hội XI",
-      "Đại hội X",
-      "Đại hội IX",
-      "Đại hội XII"
+      "Từ khi diễn ra Hội nghị Pốtxđam (tháng 7/1945) đến khi phát xít Nhật tuyên bố đầu hàng (ngày 13/8/1945)",
+      "Từ khi phát xít Nhật tuyên bố đầu hàng (ngày 13/8/1945) đến trước khi quân Đồng Minh vào Đông Dương tước khí giới quân Nhật (nửa cuối tháng 8/1945)",
+      "Từ khi phát xít Đức đầu hàng Liên Xô và Đồng minh (9/5/1945) đến khi phát xít Nhật tuyên bố đầu hàng (13/8/1945)",
+      "Từ khi diễn ra Hội nghị Pốtxđam (tháng 7/1945) đến trước khi quân Đồng Minh vào Đông Dương tước khí giới quân Nhật (nửa cuối tháng 8/1945)"
     ],
     "answer": [
-      "Đại hội XI"
+      "Từ khi phát xít Nhật tuyên bố đầu hàng (ngày 13/8/1945) đến trước khi quân Đồng Minh vào Đông Dương tước khí giới quân Nhật (nửa cuối tháng 8/1945)"
     ]
   },
   {
     "id": 9,
     "type": "single",
-    "title": "Tìm đáp án sai. Đặc trưng bản chất của chủ nghĩa xã hội Việt Nam theo tinh thần của Đại hội XI:",
+    "title": "Hội nghị Ban Chấp hành Trung ương Đảng (họp ngày 26/7/1936) chủ trương thành lập tổ chức nào để đấu tranh đòi quyền dân chủ?",
     "options": [
-      "Quyền lực thuộc về giai cấp công nhân",
-      "Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện",
-      "Có nền văn hóa tiên tiến đậm đà bản sắc dân tộc",
-      "Có quan hệ hữu nghị và hợp tác với các nước trên thế giới"
+      "Mặt trận nhân dân phản đế",
+      "Mặt trận nông dân phản đế",
+      "Mặt trận công – nông phản đế",
+      "Mặt trận vô sản phản đế"
     ],
     "answer": [
-      "Quyền lực thuộc về giai cấp công nhân"
+      "Mặt trận nhân dân phản đế"
     ]
   },
   {
     "id": 10,
     "type": "single",
-    "title": "Thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là bước quá độ:",
+    "title": "Đảng Cộng sản Đông Dương xác định mục tiêu chủ yếu trước mắt của cách mạng giai đoạn 1936 1939 là gì?",
     "options": [
-      "Trực tiếp, từ chế độ phong kiến tiến lên chế độ xã hội chủ nghĩa.",
-      "Trực tiếp, từ chế độ tư bản chủ nghĩa lên chế độ xã hội chủ nghĩa.",
-      "Gián tiếp, bỏ qua chế độ tư bản chủ nghĩa tiến lên chủ nghĩa xã hội.",
-      "Gián tiếp, bỏ qua chế độ phong kiến tiến lên chế độ xã hội chủ nghĩa."
+      "Đấu tranh chống chống thực dân Pháp, chống phong kiến nhằm giải phóng dân tộc và giành ruộng đất cho nông dân",
+      "Đấu tranh chống phong kiến, giành lại ruộng đất cho dân cày",
+      "Đấu tranh chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình",
+      "Đấu tranh chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai nhằm giải phóng dân tộc"
     ],
     "answer": [
-      "Gián tiếp, bỏ qua chế độ tư bản chủ nghĩa tiến lên chủ nghĩa xã hội."
+      "Đấu tranh chống phát xít, chống chiến tranh đế quốc, chống phản động thuộc địa và tay sai, đòi tự do, dân chủ, cơm áo và hòa bình"
     ]
   },
   {
     "id": 11,
-    "type": "multi",
-    "title": "Đặc điểm về chính trị trong thời kỳ quá độ được thể hiện ở điểm nào? (Chọn 2 đáp án đúng)",
+    "type": "single",
+    "title": "Sau 30 năm hoạt động ở nước ngoài, đầu năm 1941, lãnh tụ Nguyễn Ái Quốc về nước và làm việc ở đâu?",
     "options": [
-      "Thiết lập chuyên chính vô sản",
-      "Đa nguyên chính trị, đa đảng đối lập",
-      "Xây dựng nền dân chủ xã hội chủ nghĩa",
-      "Hoàn toàn không còn vai trò của nhà nước"
+      "Cao Bằng",
+      "Hà Giang",
+      "Lạng Sơn",
+      "Thái Nguyên"
     ],
     "answer": [
-      "Thiết lập chuyên chính vô sản",
-      "Xây dựng nền dân chủ xã hội chủ nghĩa"
+      "Cao Bằng"
     ]
   },
   {
     "id": 12,
-    "type": "multi",
-    "title": "Đặc điểm nổi bật của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì? (Chọn 2 đáp án đúng)",
+    "type": "single",
+    "title": "Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (tháng 5/1941) xác định đối tượng của cách mạng Việt Nam là gì?",
     "options": [
-      "Từ một nền sản xuất nhỏ tiến lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
-      "Xây dựng nhà nước pháp quyền tư sản",
-      "Phát triển chủ nghĩa tư bản trong thời gian ngắn để tích lũy",
-      "Có sự lãnh đạo của Đảng Cộng sản Việt Nam"
+      "Đế quốc Pháp và phát xít Nhật",
+      "Phát xít Nhật",
+      "Đế quốc Pháp, phát xít Nhật và địa chủ phong kiến tay sai",
+      "Đế quốc Pháp"
     ],
     "answer": [
-      "Từ một nền sản xuất nhỏ tiến lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa",
-      "Có sự lãnh đạo của Đảng Cộng sản Việt Nam"
+      "Đế quốc Pháp và phát xít Nhật"
     ]
   },
   {
     "id": 13,
     "type": "single",
-    "title": "Câu “Cần phải có thời kỳ quá độ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội” là của ai?",
+    "title": "Tính chất của cuộc Cách mạng Tháng Tám năm 1945 là gì?",
     "options": [
-      "Ăngghen",
-      "Heghen",
-      "C.Mác",
-      "Lênin"
+      "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới, toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính",
+      "Là một cuộc cách mạng dân tộc dân chủ nhân dân có tính chất toàn dân, toàn diện, lâu dài, dựa vào sức mình là chính",
+      "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới",
+      "Là một cuộc đấu tranh chính nghĩa có tính chất toàn dân, toàn diện, lâu dài"
     ],
     "answer": [
-      "Lênin"
+      "Là một cuộc cách mạng giải phóng dân tộc mang tính chất dân chủ mới"
     ]
   },
   {
     "id": 14,
     "type": "single",
-    "title": "Đặc điểm nổi bật của thời kỳ quá độ đó là:",
+    "title": "Liệt kê các hình thức mặt trận ở Việt Nam theo thứ tự thời gian thành lập?",
     "options": [
-      "Những yếu tố của xã hội mới đã phát triển, xoá bỏ hoàn toàn yếu tố của xã hội cũ.",
-      "Tàn dư của xã hội cũ còn tồn tại",
-      "Toàn bộ các yếu tố của xã hội bị triệt tiêu.",
-      "Những nhân tố của xã hội mới và những tàn tích của xã hội cũ tồn tại đan xen lẫn nhau, đấu tranh với nhau trên mọi lĩnh vực."
+      "Mặt trận Dân chủ Đông Dương, Mặt trận Việt Minh, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam",
+      "Mặt trận Việt Minh, Mặt trận Dân chủ Đông Dương, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam",
+      "Mặt trận Liên Việt, Mặt trận Dân chủ Đông Dương, Mặt trận Việt Minh, Mặt trận Tổ quốc Việt Nam",
+      "Mặt trận Liên Việt, Mặt trận Việt Minh, Mặt trận Dân chủ Đông Dương, Mặt trận Tổ quốc Việt Nam"
     ],
     "answer": [
-      "Những nhân tố của xã hội mới và những tàn tích của xã hội cũ tồn tại đan xen lẫn nhau, đấu tranh với nhau trên mọi lĩnh vực."
+      "Mặt trận Dân chủ Đông Dương, Mặt trận Việt Minh, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam"
     ]
   },
   {
     "id": 15,
     "type": "single",
-    "title": "Về nội dung, thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ cải tạo cách mạng sâu sắc, triệt để xã hội tư bản chủ nghĩa trên các lĩnh vực:",
+    "title": "Nội dung nào sau đây không phải là giải pháp để xây dựng Đảng trong giai đoạn hiện nay?",
     "options": [
-      "Chủ yếu về văn hóa",
-      "Chủ yếu về chính trị",
-      "Chủ yếu là chính trị.",
-      "Kinh tế, chính trị, văn hóa, xã hội"
+      "Tăng cường đổi mới nội dung, phương thức và nâng cao chất lượng công tác giáo dục chính trị, tư tưởng",
+      "Kiên định và tiếp tục nghiên cứu phát triển, vận dụng sáng tạo chủ nghĩa Mác Lênin, tư tưởng Hồ Chí Minh phù hợp thực tiễn Việt Nam",
+      "Tập trung xây dựng đội ngũ cán bộ các cấp, nhất là cấp chiến lược và người đứng đầu gắn với đổi mới, sắp xếp tổ chức bộ máy của hệ thống chính trị tinh gọn, hoạt động hiệu lực, hiệu quả",
+      "Hoàn thiện hệ thống pháp luật Việt Nam và cơ chế thực hiện pháp luật hiệu quả, bảo đảm nguyên tắc “thượng tôn” Hiến pháp và pháp luật"
     ],
     "answer": [
-      "Kinh tế, chính trị, văn hóa, xã hội"
+      "Hoàn thiện hệ thống pháp luật Việt Nam và cơ chế thực hiện pháp luật hiệu quả, bảo đảm nguyên tắc “thượng tôn” Hiến pháp và pháp luật"
     ]
   },
   {
     "id": 16,
     "type": "single",
-    "title": "Phát triển bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam được hiểu như thế nào?",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10/1930) xác định mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa là:",
     "options": [
-      "Bỏ qua sự phát triển của lực lượng sản xuất tư bản chủ nghĩa",
-      "Bỏ qua các yếu tố gắn với phương thức sản xuất tư bản chủ nghĩa",
-      "Không xây dựng quan hệ sản xuất tư bản chủ nghĩa",
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất va kiến trúc thượng tang tư bản chủ nghĩa"
+      "Mâu thuẫn giữa dân tộc Việt Nam và thực dân Pháp",
+      "Có 2 mâu thuẫn chủ yếu: Mâu thuẫn giữa dân tộc Việt Nam và thực dân Pháp; Mâu thuẫn giữa giai cấp nông dân và địa chủ phong kiến",
+      "Luận cương không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa",
+      "Mâu thuẫn giữa giai cấp nông dân và địa chủ phong kiến"
     ],
     "answer": [
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất va kiến trúc thượng tang tư bản chủ nghĩa"
+      "Luận cương không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa"
     ]
   },
   {
     "id": 17,
     "type": "single",
-    "title": "Chọn từ đúng điền vào chỗ trống để hoàn thành mục tiêu của Đảng xác định trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta: Độc lập dân tộc gắn liền với chủ nghĩa xã hội; dân giàu, nước mạnh, dân chủ, .... , văn minh",
+    "title": "Luận cương chính trị của Đảng Cộng sản Đông Dương (tháng 10/1930) do ai soạn thảo?",
     "options": [
-      "Phát triển",
-      "Công bằng",
-      "Bình đắng",
-      "Tiến bộ"
+      "Lãnh tụ Nguyễn Ái Quốc",
+      "Tổng Bí thư Trần Phú",
+      "Tổng Bí thư Lê Hồng Phong",
+      "Tổng Bí thư Trường Chinh"
     ],
     "answer": [
-      "Công bằng"
+      "Tổng Bí thư Trần Phú"
     ]
   },
   {
     "id": 18,
     "type": "single",
-    "title": "Theo quan điểm của chủ nghĩa Mác - Lênin mốc bắt đầu của thời kỳ quá độ lên chủ nghĩa xã hội từ khi nào?",
+    "title": "Đảng Cộng sản Đông Dương xác định đối tượng của cách mạng giai đoạn 1936 – 1939 là gì?",
     "options": [
-      "Khi giai cấp công nhân đấu tranh giành chính quyền",
-      "Khi giai cấp công nhân tiến hành cải tạo xã hội cũ và xây dựng xã hội mới",
-      "Khi giai cấp công nhân và nhân dân lao động tiến hành cải tạo xã hội cũ",
-      "Khi giai cấp công nhân và nhân dân lao động giành được chính quyền"
+      "Đế quốc xâm lược",
+      "Địa chủ phong kiến",
+      "Một bộ phận đế quốc xâm lược và tay sai",
+      "Địa chủ phong kiến và đế quốc xâm lược"
     ],
     "answer": [
-      "Khi giai cấp công nhân và nhân dân lao động giành được chính quyền"
+      "Một bộ phận đế quốc xâm lược và tay sai"
     ]
   },
   {
     "id": 19,
     "type": "single",
-    "title": "Đặc điểm của thời kỳ quá độ lên chủ nghĩa trên lĩnh vực kinh tế là gì?",
+    "title": "Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng (tháng 5/1941) chủ trương giải quyết vấn đề dân tộc trong khuôn khổ từng nước ở Đông Dương, thi hành chính sách nào?",
     "options": [
-      "Tồn tại giai cấp đối kháng",
-      "Tồn tại đấu tranh giai cấp",
-      "Tồn tại nhiều thành phần kinh tế",
-      "Tồn tại nhiểu tàn dư văn hóa của chế độ cũ"
+      "\"Dân tộc tự quyết\"",
+      "\"Khu vực tự quyết\"",
+      "\"Nhân dân tự quyết\"",
+      "\"Vô sản tự quyết\""
     ],
     "answer": [
-      "Tồn tại nhiều thành phần kinh tế"
+      "\"Dân tộc tự quyết\""
     ]
   },
   {
     "id": 20,
     "type": "single",
-    "title": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở nước ta, được hiểu là:",
+    "title": "Tại Hội nghị cán bộ Trung ương (tháng 11-1940), Ban Chấp hành Trung ương Đảng nhận định điều gì?",
     "options": [
-      "Bỏ qua việc xác lập vị trí thống trị của kiến trúc thượng tầng tư bản chủ nghĩa nhưng không kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa",
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất tư bản chủ nghĩa nhưng kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa",
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa nhưng không kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa",
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa"
+      "Cách mạng phản đế và cách mạng thổ địa không thể đồng thời tiến, cách mạng phản đế làm trước, cách mạng thổ địa làm sau",
+      "Làm tư sản dân quyền cách mạng có tính chất thổ địa và phản đế, đòi tự do, dân chủ, cơm áo, hòa bình",
+      "Cách mạng phản đế và cách mạng thổ địa phải đồng thời tiến, không thể cái làm trước, cái làm sau",
+      "Cách mạng phản đế và cách mạng thổ địa không thể đồng thời tiến, cách mạng thổ địa làm trước, cách mạng phản đế làm sau"
     ],
     "answer": [
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa"
+      "Cách mạng phản đế và cách mạng thổ địa không thể đồng thời tiến, cách mạng phản đế làm trước, cách mạng thổ địa làm sau"
     ]
   },
   {
     "id": 21,
     "type": "single",
-    "title": "Trong cuốn sách “Một số vấn đề lý luận và thực tiễn về chủ nghĩa xã hội và con đường đi lên chủ nghĩa xã hội ở Việt Nam\", Tổng Bí thư Nguyễn Phú Trọng khẳng định: đường lối cơ bản, xuyên suốt của cách mạng Việt Nam và cũng là điểm cốt yếu trong di sản tư tưởng của Chủ tịch Hồ Chí Minh là:",
+    "title": "Hội nghị toàn quốc của Đảng (họp ngày 14 – 15/8/1945 tại Tân Trào) quyết định phát động toàn dân nổi dậy tổng khởi nghĩa giành chính quyền với những nguyên tắc chỉ đạo là gì?",
     "options": [
-      "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa",
-      "Chủ nghĩa xã hội và giải phóng giai cấp vô sản",
-      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
-      "Độc lập dân tộc gắn liền với hội nhập kinh tế quốc tế"
+      "Đánh nhanh, thắng nhanh",
+      "Tập trung, thống nhất và kịp thời",
+      "Đánh chắc, thắng chắc",
+      "Đoàn kết, quyết tâm và kịp thời"
     ],
     "answer": [
-      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội"
+      "Tập trung, thống nhất và kịp thời"
     ]
   },
   {
     "id": 22,
     "type": "single",
-    "title": "Chọn phương án sai:",
+    "title": "Bài học “phải giương cao ngọn cờ độc lập dân tộc” rút ra từ cuộc Cách mạng Tháng Tám năm 1945 được thể hiện chủ yếu như thế nào trong giai đoạn hiện nay?",
     "options": [
-      "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa nhưng có sự tiếp thu, kế thừa toàn bộ các lĩnh vực đã tạo ra dưới chế độ tư bản chủ nghĩa",
-      "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
-      "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là con đường cách mạng tất yếu chủ quan, con đường xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội",
-      "Con đường đi lên chủ nghĩa xã hội của nước ta là sự phát triển quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa"
+      "Giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa và vận dụng cách mạng công nghiệp",
+      "Quyết tâm thực hiện hai nhiệm vụ chống chủ nghĩa tư bản và xóa bỏ tàn dư của xã hội phong kiến",
+      "Giải quyết đúng đắn mối quan hệ giữa hai nhiệm vụ độc lập dân tộc và cách mạng ruộng đất",
+      "Kết hợp chặt chẽ giữa hai nhiệm vụ xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa"
     ],
     "answer": [
-      "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa nhưng có sự tiếp thu, kế thừa toàn bộ các lĩnh vực đã tạo ra dưới chế độ tư bản chủ nghĩa"
+      "Kết hợp chặt chẽ giữa hai nhiệm vụ xây dựng và bảo vệ Tổ quốc xã hội chủ nghĩa"
     ]
   },
   {
     "id": 23,
     "type": "single",
-    "title": "Tại sao cho rằng con đường cách mạng Việt Nam là quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là một tất yếu?",
+    "title": "Hội nghị lần thứ nhất của Ban Chấp hành Trung ương Đảng (tháng 10/1930) quyết định đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương là do:",
     "options": [
-      "Vì nó phù hợp với đặc điểm của đất nước và xu thế phát triển của thời đại",
-      "Vì không cần tiếp thu thành tựu khoa học, kỹ thuật dưới chế độ tư bản chủ nghĩa",
-      "Vì sự phát triển của lực lượng sản xuất ngày càng cao",
-      "Vì không cần tạo ra sự biến đổi về chất trên tất cả các lĩnh vực"
+      "Phạm vi Đảng rộng rãi hơn và vô sản An Nam, Cao Miên, Lào cần phải liên hệ mật thiết với nhau",
+      "Thành lập một Đảng mới ra đời để tăng cường tổ chức lãnh đạo cuộc đấu tranh của khu vực Đông Dương",
+      "An Nam, Cao Miên và Lào tuy tiếng nói, phong tục khác nhau nhưng có nét tương đồng về kinh tế và chính trị, kỳ thực chỉ thành một dân tộc mà thôi",
+      "Theo yêu cầu của Tổng Bí thư Trần Phú"
     ],
     "answer": [
-      "Vì nó phù hợp với đặc điểm của đất nước và xu thế phát triển của thời đại"
+      "Phạm vi Đảng rộng rãi hơn và vô sản An Nam, Cao Miên, Lào cần phải liên hệ mật thiết với nhau"
     ]
   },
   {
     "id": 24,
     "type": "single",
-    "title": "Căn cứ vào giáo trình Chủ nghĩa xã hội khoa học, hãy xác định khái niệm dùng để chỉ một chế độ xã hội tốt đẹp, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa",
+    "title": "Điều kiện nào tạo ra khả năng đấu tranh công khai, hợp pháp cho phong trào cách mạng Đông Dương giai đoạn 1936 – 1939?",
     "options": [
-      "Thời kỳ quá độ lên chủ nghĩa xã hội",
-      "Chủ nghĩa xã hội",
-      "Chủ nghĩa cộng sản",
-      "Thời kỳ quá độ"
+      "Đảng Cộng sản Đông Dương lãnh đạo",
+      "Sự xuất hiện của chủ nghĩa phát xít và nguy cơ chiến tranh thế giới",
+      "Mặt trận Nhân dân Pháp lên cầm quyền",
+      "Chủ trương chuyển hướng chiến lược cách mạng thế giới của Quốc tế Cộng sản"
     ],
     "answer": [
-      "Chủ nghĩa xã hội"
+      "Mặt trận Nhân dân Pháp lên cầm quyền"
     ]
   },
   {
     "id": 25,
     "type": "single",
-    "title": "Theo chủ nghĩa Mác – Lênin có mấy hình thức quá độ lên chủ nghĩa xã hội?",
+    "title": "Chính phủ Mặt trận nhân dân Pháp ra đời (năm 1936) tác động như thế nào đến điều kiện cách mạng ở Đông Dương?",
     "options": [
-      "3",
-      "1",
-      "2",
-      "4"
+      "Tạo không khí chính trị thuận lợi cho cuộc đấu tranh đòi các quyền tự do, dân chủ, cải thiện đời sống của nhân dân các nước Đông Dương",
+      "Thúc đẩy mâu thuẫn trở nên gay gắt giữa nhân dân Pháp và nhân dân ở Đông Dương",
+      "Tạo điều kiện chín muồi cho cuộc đấu tranh giải phóng dân tộc ở các nước Đông Dương",
+      "Tăng cường áp bức chính trị và bóc lột kinh tế đối với nhân dân các nước Đông Dương"
     ],
     "answer": [
-      "2"
+      "Tạo không khí chính trị thuận lợi cho cuộc đấu tranh đòi các quyền tự do, dân chủ, cải thiện đời sống của nhân dân các nước Đông Dương"
     ]
   },
   {
     "id": 26,
-    "type": "multi",
-    "title": "Thời kỳ quá độ lên chủ nghĩa xã hội có những mâu thuẫn nào cần giải quyết? (Chọn 2 đáp án đúng)",
+    "type": "single",
+    "title": "Hội nghị Ban Chấp hành Trung ương Đảng (tháng 11/1939) chủ trương thành lập Mặt trận dân tộc thống nhất phản đế Đông Dương nhằm mục đích gì?",
     "options": [
-      "Mâu thuẫn giữa cái cũ và cái mới trong xã hội",
-      "Mâu thuẫn giữa các tầng lớp lao động và tư sản hoàn toàn biến mất.",
-      "Mâu thuẫn giữa năng suất lao động và nhu cầu phát triển xã hội.",
-      "Mâu thuẫn giữa các thành phần kinh tế khác nhau trong xã hội"
+      "Tập hợp các giai cấp, tầng lớp trong xã hội Việt Nam đấu tranh đánh đổ đế quốc Pháp và tay sai, giành độc lập cho dân tộc, giành ruộng đất cho nông dân",
+      "Tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước ở Đông Dương đấu tranh đánh đổ đế quốc Pháp và tay sai, giành lại độc lập hoàn toàn cho các dân tộc Đông Dương",
+      "Tập hợp các giai cấp, tầng lớp trong xã hội Việt Nam đấu tranh đánh đổ đế quốc Pháp và tay sai, giành độc lập cho dân tộc",
+      "Tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước trong khu vực Đông Dương đấu tranh đánh đổ đế quốc phát xít Pháp Nhật, giành độc lập hoàn toàn cho các dân tộc Đông Dương"
     ],
     "answer": [
-      "Mâu thuẫn giữa cái cũ và cái mới trong xã hội",
-      "Mâu thuẫn giữa các thành phần kinh tế khác nhau trong xã hội"
+      "Tập hợp tất cả các dân tộc, các giai cấp, đảng phái và cá nhân yêu nước ở Đông Dương đấu tranh đánh đổ đế quốc Pháp và tay sai, giành lại độc lập hoàn toàn cho các dân tộc Đông Dương"
     ]
   },
   {
     "id": 27,
-    "type": "multi",
-    "title": "Việc \"bỏ qua chế độ tư bản chủ nghĩa\" ở Việt Nam có nghĩa là: (Chọn 2 đáp án đúng)",
+    "type": "single",
+    "title": "Phát huy bài học kinh nghiệm của Đảng Cộng sản Việt Nam về xây dựng lực lượng trong Cách mạng Tháng Tám năm 1945 được thể hiện chủ yếu như thế nào trong giai đoạn hiện nay?",
     "options": [
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
-      "Tiếp thu, kế thừa những thành tựu nhân loại đã đạt được dưới chủ nghĩa tư bản",
-      "Tăng cường sở hữu tư nhân để phát triển lực lượng sản xuất",
-      "Loại bỏ hoàn toàn tất cả yếu tố tư bản trong nền kinh tế"
+      "Xây dựng, hoàn thiện hệ thống pháp luật",
+      "Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+      "Xây dựng, hoàn thiện Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+      "Nâng cao vai trò nòng cốt chính trị của Mặt trận Tổ quốc Việt Nam"
     ],
     "answer": [
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
-      "Tiếp thu, kế thừa những thành tựu nhân loại đã đạt được dưới chủ nghĩa tư bản"
+      "Nâng cao vai trò nòng cốt chính trị của Mặt trận Tổ quốc Việt Nam"
     ]
   },
   {
     "id": 28,
-    "type": "tfset",
-    "title": "Chọn đáp án (Đúng hoặc Sai) với từng phát biểu sau:",
-    "statements": [
-      {
-        "text": "Trong thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội tồn tại chủ yếu là tư tưởng vô sản.",
-        "answer": false
-      },
-      {
-        "text": "Trong thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội tồn tại nền kinh tế nhiều thành phần.",
-        "answer": true
-      },
-      {
-        "text": "Đặc điểm cơ bản của thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ cải tạo cách mạng sâu sắc, triệt để trên lĩnh vực kinh tế.",
-        "answer": true
-      },
-      {
-        "text": "Trong thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội tồn tại nhiều giai cấp, tầng lớp.",
-        "answer": true
-      }
+    "type": "single",
+    "title": "Chủ trương điều chỉnh chiến lược cách mạng của Đảng được bắt đầu từ Hội nghị nào?",
+    "options": [
+      "Hội nghị Trung ương 7 (tháng 11/1940)",
+      "Hội nghị Trung ương 8 (tháng 5/1941)",
+      "Hội nghị Trung ương 6 (tháng 11/1939)",
+      "Hội nghị Trung ương 5 (tháng 3/1938)"
+    ],
+    "answer": [
+      "Hội nghị Trung ương 6 (tháng 11/1939)"
     ]
   },
   {
     "id": 29,
-    "type": "tfset",
-    "title": "Chọn đáp án (Đúng hoặc Sai) với từng phát biểu sau:",
-    "statements": [
-      {
-        "text": "Trong thời kỳ quá độ lên chủ nghĩa xã hội tồn tại nhiều thành phần kinh tế",
-        "answer": true
-      },
-      {
-        "text": "Thời kỳ quá độ lên chủ nghĩa xã hội có sự tồn tại song song giữa các yếu tố cũ và yếu tố mới",
-        "answer": true
-      },
-      {
-        "text": "Thời kỳ quá độ lên chủ nghĩa xã hội chỉ có kinh tế nhà nước tồn tại và phát triển",
-        "answer": false
-      },
-      {
-        "text": "Trong thời kỳ quá độ lên chủ nghĩa xã hội kinh tế tư nhân bị xóa bỏ hoàn toàn",
-        "answer": false
-      }
+    "type": "single",
+    "title": "Để đề ra chủ trương lãnh đạo phong trào cách mạng 1936–1939, Ban Chấp hành Trung ương Đảng xác định mối quan hệ giữa nhiệm vụ phản đế và điền địa như thế nào?",
+    "options": [
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, trong đó nhiệm vụ phản đế quan trọng hơn, cần giải quyết trước.",
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, dựa vào hoàn cảnh thực tiễn để lựa chọn nhiệm vụ nào quan trọng hơn mà giải quyết trước.",
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, trong đó nhiệm vụ điền địa quan trọng hơn, cần giải quyết trước.",
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau và có tầm quan trọng ngang nhau."
+    ],
+    "answer": [
+      "Nhiệm vụ phản đế và điền địa có mối quan hệ khăng khít với nhau, dựa vào hoàn cảnh thực tiễn để lựa chọn nhiệm vụ nào quan trọng hơn mà giải quyết trước."
     ]
   },
   {
     "id": 30,
-    "type": "tfset",
-    "title": "Chọn đáp án (Đúng hoặc Sai) với từng phát biểu sau:",
-    "statements": [
-      {
-        "text": "Việt Nam quá độ lên chủ nghĩa xã hội từ một nền sản xuất nhỏ, bỏ qua chế độ tư bản chủ nghĩa",
-        "answer": true
-      },
-      {
-        "text": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là nhà nước của nhân dân, do nhân dân, vì nhân dân",
-        "answer": true
-      },
-      {
-        "text": "Chủ nghĩa xã hội ở Việt Nam không chấp nhận kinh tế tư nhân tồn tại song song với kinh tế nhà nước",
-        "answer": false
-      },
-      {
-        "text": "Việc “bỏ qua\" chế độ tư bản chủ nghĩa là không kế thừa bất kỳ yếu tố tích cực nào của chủ nghĩa tư bản",
-        "answer": false
-      }
+    "type": "single",
+    "title": "Ngay sau khi Cách mạng Tháng Tám năm 1945 thành công, đã thành lập chính quyền nhà nước nào sau đây?",
+    "options": [
+      "Chính quyền nhà nước theo hình thức Xô viết.",
+      "Chính quyền nhà nước chuyên chính vô sản.",
+      "Chính quyền nhà nước quân chủ lập hiến.",
+      "Chính quyền nhà nước dân chủ nhân dân."
+    ],
+    "answer": [
+      "Chính quyền nhà nước dân chủ nhân dân."
     ]
   },
   {
     "id": 31,
-    "type": "tfset",
-    "title": "Chọn đáp án (Đúng hoặc Sai) với từng phát biểu sau:",
-    "statements": [
-      {
-        "text": "Thực chất của thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ cải biến cách mạng từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa",
-        "answer": true
-      },
-      {
-        "text": "Quá độ gián tiếp từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước chưa trải qua chủ nghĩa tư bản phát triển",
-        "answer": true
-      },
-      {
-        "text": "Quá độ trực tiếp từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước đã trải qua chủ nghĩa tư bản phát triển",
-        "answer": true
-      },
-      {
-        "text": "Học thuyết hình thái kinh tế - xã hội của chủ nghĩa Mác - Lênin đã chỉ rõ: Lịch sử xã hội đã trải qua 4 hình thái kinh tế - xã hội",
-        "answer": false
-      }
+    "type": "multi",
+    "title": "Đại hội đại biểu lần thứ nhất của Đảng (tháng 3/1935) xác định nhiệm vụ trước mắt của cách mạng là: (Chọn 3 đáp án đúng)",
+    "options": [
+      "Mở rộng tuyên truyền chống đế quốc, chống chiến tranh.",
+      "Đẩy mạnh cuộc vận động tập hợp quần chúng.",
+      "Thực hiện cải cách ruộng đất.",
+      "Củng cố và phát triển Đảng."
+    ],
+    "answer": [
+      "Mở rộng tuyên truyền chống đế quốc, chống chiến tranh.",
+      "Đẩy mạnh cuộc vận động tập hợp quần chúng.",
+      "Củng cố và phát triển Đảng."
     ]
   },
   {
     "id": 32,
-    "type": "tfset",
-    "title": "Chọn đáp án (Đúng hoặc Sai) với từng phát biểu sau:",
-    "statements": [
-      {
-        "text": "Chủ nghĩa xã hội ở Việt Nam không bao gồm việc xây dựng nền kinh tế thị trường",
-        "answer": false
-      },
-      {
-        "text": "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là sự lựa chọn duy nhất đúng, khoa học, phản ánh đúng quy luật phát triển khách quan của cách mạng Việt Nam trong thời đại ngày nay",
-        "answer": true
-      },
-      {
-        "text": "Việt Nam thực hiện quá độ trực tiếp đi lên chủ nghĩa xã hội",
-        "answer": false
-      },
-      {
-        "text": "Phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa là một trong những phương hướng xây dựng chủ nghĩa xã hội ở Việt Nam",
-        "answer": true
-      }
+    "type": "multi",
+    "title": "Các tổ chức mặt trận được thành lập để tập hợp, đoàn kết các giai cấp, tầng lớp dân tộc là: (Chọn 2 đáp án đúng)",
+    "options": [
+      "Tân Việt cách mạng Đảng (tháng 7/1928).",
+      "Hội Phản đế đồng minh (tháng 11/1930).",
+      "Việt Nam Quốc dân Đảng (tháng 12/1927).",
+      "Việt Minh (tháng 5/1941)."
+    ],
+    "answer": [
+      "Hội Phản đế đồng minh (tháng 11/1930).",
+      "Việt Minh (tháng 5/1941)."
     ]
   },
   {
     "id": 33,
-    "type": "drag_pairs",
-    "title": "Kéo thả các đáp án khớp với các phát biểu từ 1–3:",
-    "pairs": {
-      "____ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước đã trải qua chủ nghĩa tư bản phát triển.": "Quá độ trực tiếp",
-      "____ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đối với những nước chưa trải qua chủ nghĩa tư bản phát triển.": "Quá độ gián tiếp",
-      "Thực chất của ____ lên chủ nghĩa xã hội là thời kỳ cải biến cách mạng từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa.": "Thời kỳ quá độ"
-    }
+    "type": "multi",
+    "title": "Những hạn chế của Luận cương chính trị (tháng 10/1930) là: (Chọn 3 đáp án đúng)",
+    "options": [
+      "Không đề ra được một chiến lược liên minh dân tộc và giai cấp rộng rãi.",
+      "Không vạch ra được điều kiện cốt yếu cho sự thắng lợi của cách mạng ở Đông Dương là cần phải có một Đảng Cộng sản lãnh đạo.",
+      "Không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa.",
+      "Không nhấn mạnh nhiệm vụ giải phóng dân tộc."
+    ],
+    "answer": [
+      "Không đề ra được một chiến lược liên minh dân tộc và giai cấp rộng rãi.",
+      "Không nêu rõ mâu thuẫn chủ yếu của xã hội Việt Nam thuộc địa.",
+      "Không nhấn mạnh nhiệm vụ giải phóng dân tộc."
+    ]
   },
   {
     "id": 34,
-    "type": "drag_pairs",
-    "title": "Kéo thả các đáp án khớp với các phát biểu từ 1 – 3 về trái dưới đây:",
-    "pairs": {
-      "Việt Nam thực hiện______ đi lên chủ nghĩa xã hội": "quá độ gián tiếp",
-      "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa, tức là bỏ qua việc xác lập______ của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.": "vị trí thống trị",
-      "Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là con đường cách mạng______": "tất yếu khách quan"
-    }
+    "type": "multi",
+    "title": "Ý nghĩa lịch sử của Cao trào cách mạng 1930–1931 đối với cách mạng Việt Nam là: (Chọn 2 đáp án đúng)",
+    "options": [
+      "Khẳng định trong thực tế năng lực lãnh đạo cách mạng của Đảng Cộng sản Việt Nam.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về kết hợp hai nhiệm vụ phản đế và phản phong.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về thực hiện liên minh công nông dưới sự lãnh đạo của giai cấp nông dân.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về thực hiện chiến tranh nhân dân"
+    ],
+    "answer": [
+      "Khẳng định trong thực tế năng lực lãnh đạo cách mạng của Đảng Cộng sản Việt Nam.",
+      "Để lại cho Đảng những kinh nghiệm quý báu về kết hợp hai nhiệm vụ phản đế và phản phong."
+    ]
   },
   {
     "id": 35,
     "type": "multi",
-    "title": "Đặc điểm về kinh tế của thời kỳ quá độ lên chủ nghĩa xã hội gồm: (Chọn 2 đáp án đúng)",
+    "title": "Luận cương chính trị (10/1930) xác định nhiệm vụ cốt yếu của cách mạng tư sản dân quyền là gì? (Chọn 2 đáp án đúng)",
     "options": [
-      "Có những thành phần kinh tế đổi lập nhau",
-      "Hoàn toàn không còn kinh tế tư nhân.",
-      "Chỉ có kinh tế nhà nước tổn tại và phát triển.",
-      "Tồn tại nền kinh tế nhiều thành phần"
+      "Đánh đổ đế quốc Pháp, giành độc lập hoàn toàn.",
+      "Xây dựng chủ nghĩa xã hội ngay lập tức.",
+      "Đánh đổ phong kiến và thực hiện cách mạng thổ địa triệt để.",
+      "Thực hiện công nghiệp hóa đất nước."
     ],
     "answer": [
-      "Có những thành phần kinh tế đổi lập nhau",
-      "Tồn tại nền kinh tế nhiều thành phần"
+      "Đánh đổ đế quốc Pháp, giành độc lập hoàn toàn.",
+      "Đánh đổ phong kiến và thực hiện cách mạng thổ địa triệt để."
     ]
   },
   {
     "id": 36,
-    "type": "drag_pairs",
-    "title": "Kéo thả các đáp án khớp với các phát biểu từ 1 – 3 về trái dưới đây:",
-    "pairs": {
-      "Việt Nam xây dựng nền ______ có sự điều tiết của nhà nước.": "kinh tế thị trường",
-      "Một đặc trưng chính trị của chủ nghĩa xã hội là xây dựng _____ xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân.": "nhà nước pháp quyền",
-      "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam tôn trọng, bảo vệ và bảo đảm ______": "quyền con người"
-    }
+    "type": "multi",
+    "title": "Luận cương chính trị (tháng 10/1930) khẳng định: (Chọn 2 đáp án đúng)",
+    "options": [
+      "Giải quyết vấn đề thổ địa là cơ sở để Đảng giành quyền lãnh đạo dân cày.",
+      "Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền.",
+      "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+      "Cách mạng phản đế và cách mạng thổ địa phải đồng thời tiến, không thể cái làm trước, cái làm sau."
+    ],
+    "answer": [
+      "Giải quyết vấn đề thổ địa là cơ sở để Đảng giành quyền lãnh đạo dân cày.",
+      "Vấn đề thổ địa là cái cốt của cách mạng tư sản dân quyền."
+    ]
   },
   {
     "id": 37,
-    "type": "single",
-    "title": "Cuộc cách mạng của giai cấp công nhân và nhân dân lao động dưới sự lãnh đạo của Đảng cộng sản chống lại giai cấp tư sản, là cuộc cách mạng:",
+    "type": "multi",
+    "title": "Hội nghị Trung ương Đảng (29–30/3/1938) quyết định những nội dung nào? (Chọn 2 đáp án đúng)",
     "options": [
-      "Cách mạng vô sản",
-      "Cách mạng tư sản",
-      "Cách mạng xã hội",
-      "Cách mạng dân chủ tư sản"
+      "Bầu đồng chí Trường Chinh làm Tổng Bí thư của Đảng.",
+      "Bầu đồng chí Nguyễn Văn Cừ làm Tổng Bí thư của Đảng.",
+      "Lập Mặt trận Việt Minh để tập hợp rộng rãi lực lượng, phát triển phong trào.",
+      "Lập Mặt trận Dân chủ Đông Dương để tập hợp rộng rãi lực lượng, phát triển phong trào."
     ],
     "answer": [
-      "Cách mạng vô sản"
+      "Bầu đồng chí Nguyễn Văn Cừ làm Tổng Bí thư của Đảng.",
+      "Lập Mặt trận Dân chủ Đông Dương để tập hợp rộng rãi lực lượng, phát triển phong trào."
     ]
   },
   {
     "id": 38,
     "type": "multi",
-    "title": "Hai loại quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản đó là: (Chọn 2 đáp án đúng nhất)",
+    "title": "Phong trào đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình (1936–1939) được thực hiện dưới các hình thức nào? (Chọn 3 đáp án đúng)",
     "options": [
-      "Quá độ gián tiếp",
-      "Quá độ trực tiếp",
-      "Quá độ cơ bản",
-      "Quá độ không cơ bản."
+      "Đấu tranh trên mặt trận báo chí.",
+      "Đấu tranh nghị trường.",
+      "Tổ chức các cuộc mít tinh để tập hợp “dân nguyện”.",
+      "Đấu tranh trên mặt trận quân sự."
     ],
     "answer": [
-      "Quá độ gián tiếp",
-      "Quá độ trực tiếp"
+      "Đấu tranh trên mặt trận báo chí.",
+      "Đấu tranh nghị trường.",
+      "Tổ chức các cuộc mít tinh để tập hợp “dân nguyện”."
     ]
   },
   {
     "id": 39,
-    "type": "multi",
-    "title": "Những đặc điểm nổi bật trong thời kỳ quá độ lên chủ nghĩa xã hội gồm: (Chọn 2 đáp án đúng nhất)",
-    "options": [
-      "Tổn tại nhiều thành phần kinh tế khác nhau.",
-      "Xã hội hoàn toàn không còn giai cấp.",
-      "Không còn mâu thuẫn xã hội nào.",
-      "Sự tồn tại song song của các yếu tổ củ và yếu tố mới"
-    ],
-    "answer": [
-      "Tổn tại nhiều thành phần kinh tế khác nhau.",
-      "Sự tồn tại song song của các yếu tổ củ và yếu tố mới"
+    "type": "tfset",
+    "title": "Xác định tính ĐÚNG/SAI của các khẳng định sau: Hội nghị Trung ương lần thứ nhất (10/1930) quyết định:",
+    "statements": [
+      {
+        "text": "Đổi tên Đảng Cộng sản Việt Nam thành Đảng Cộng sản Đông Dương.",
+        "answer": true
+      },
+      {
+        "text": "Đảng ra hoạt động công khai, tách thành 3 Đảng, ở Việt Nam, Đảng có tên là Đảng Lao động Việt Nam",
+        "answer": false
+      },
+      {
+        "text": "Đổi tên Đảng Cộng sản Việt Nam thành Đông Dương Cộng sản liên đoàn",
+        "answer": false
+      },
+      {
+        "text": "Đổi tên Đảng Cộng sản Việt Nam thành An Nam Cộng sản Đảng",
+        "answer": false
+      }
     ]
   },
   {
     "id": 40,
-    "type": "multi",
-    "title": "Đặc điểm cơ bản của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì? (Chọn 2 đáp án đúng nhất)",
-    "options": [
-      "Chuyển thẳng từ chế độ phong kiến lên chủ nghĩa xã hội",
-      "Bò qua chế độ phong kiến",
-      "Xây dựng nên kinh tế thị trường định hướng xã hội chủ nghĩa",
-      "Bò qua chế độ tư bản chủ nghĩa"
-    ],
-    "answer": [
-      "Xây dựng nên kinh tế thị trường định hướng xã hội chủ nghĩa",
-      "Bò qua chế độ tư bản chủ nghĩa"
+    "type": "drag_pairs",
+    "title": "Sắp xếp tên tác giả tương ứng với các văn kiện Đảng:",
+    "pairs": {
+      "Cương lĩnh chính trị đầu tiên của Đảng (tháng 2/1930)": "Nguyễn Ái Quốc",
+      "Chung quanh vấn đề chiến sách mới (tháng 10/1936)": "Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương",
+      "Cuốn “Tờrốtxky và phản cách mạng” (tháng 5/1937)": "Hà Huy Tập",
+      "Luận cương chính trị (tháng 10/1930)": "Trần Phú"
+    }
+  },
+  {
+    "id": 41,
+    "type": "drag_pairs",
+    "title": "Lựa chọn và điền cụm từ thích hợp vào chỗ trống để hoàn thiện nội dung phương hướng chiến lược của cách mạng được Đảng xác định trong Luận cương chính trị (tháng 10/1930):",
+    "pairs": {
+      "Tính chất của cách mạng Đông Dương lúc đầu là một cuộc _____ có tính chất _____. Sau đó sẽ tiếp tục phát triển, bỏ qua thời kỳ tư bổn mà tranh đấu thẳng lên con đường xã hội chủ nghĩa": "Cách mạng tư sản dân quyền – thổ địa và phản đế"
+    },
+    "extras": [
+      "Cách mạng dân tộc dân chủ nhân dân – thổ địa và phản đế",
+      "Cách mạng tư sản dân quyền – độc lập dân tộc và phản đế",
+      "Cách mạng dân tộc dân chủ nhân dân – độc lập dân tộc và phản đế"
     ]
+  },
+  {
+    "id": 42,
+    "type": "drag_pairs",
+    "title": "Sắp xếp các mốc thời gian tương ứng với các sự kiện đã diễn ra:",
+    "pairs": {
+      "Quốc tế Cộng sản họp Đại hội VII tại Mátxcơva (Liên Xô)": "Tháng 7/1935",
+      "Khủng hoảng kinh tế thế giới": "Từ năm 1929 đến năm 1933",
+      "Chính phủ Mặt trận nhân dân Pháp được thành lập": "Năm 1936",
+      "Mặt trận nhân dân Pháp được thành lập": "Tháng 5/1935"
+    }
+  },
+  {
+    "id": 43,
+    "type": "drag_pairs",
+    "title": "Lựa chọn và điền cụm từ thích hợp vào chỗ trống:\n“Tháng 5/1941, Nguyễn Ái Quốc chủ trì Hội nghị lần thứ tám Ban Chấp hành Trung ương Đảng. Hội nghị khẳng định: ‘Vấn đề chính là nhận định cuộc cách mạng trước mắt của Việt Nam là ___(1)___, lập ___(2)___, khẩu hiệu chính là ___(3)___, chống Nhật, chống Pháp, tranh lại độc lập; ___(4)___.”",
+    "pairs": {
+      "(1)": "Một cuộc cách mạng giải phóng dân tộc",
+      "(2)": "Mặt trận Việt Minh",
+      "(3)": "Đoàn kết toàn dân",
+      "(4)": "Hoãn cách mạng ruộng đất"
+    }
+  },
+  {
+    "id": 44,
+    "type": "drag_pairs",
+    "title": "Kéo thả thời gian tương ứng với từng sự kiện dưới đây:",
+    "pairs": {
+      "Mỹ ném bom nguyên tử xuống thành phố Hiroshima.": "Ngày 6/8/1945",
+      "Mỹ ném bom nguyên tử xuống thành phố Nagasaki.": "Ngày 9/8/1945",
+      "Chính phủ Nhật tuyên bố đầu hàng Đồng minh không điều kiện.": "Ngày 15/8/1945",
+      "Ủy ban Khởi nghĩa toàn quốc ban bố “Quân lệnh số 1”, phát đi lệnh tổng khởi nghĩa trong cả nước.": "Ngày 13/8/1945"
+    }
   }
 ];
 
@@ -2415,6 +2445,7 @@ function reset(shuffleAll = true) {
       q.__prompts = shuffle(entries.map(([k]) => k));
       q.__options = shuffle(entries.map(([_, v]) => v));
       q.__extras = q.extras ? shuffle(q.extras) : [];
+      q.__pool = shuffle([...q.__options, ...q.__extras]);
     }
     if (q.type === "drag_groups") {
       q.__items = shuffle(q.items);
@@ -2562,7 +2593,7 @@ function render() {
       });
       wrap.append(zones);
       const pool = el("div", { class: "pool" });
-      [...q.__options, ...(q.__extras || [])].forEach((optText) => {
+      (q.__pool || [...q.__options, ...(q.__extras || [])]).forEach((optText) => {
         pool.append(
           el("div", { class: "pill", draggable: true, dataset: { txt: optText } }, optText)
         );
@@ -2933,7 +2964,7 @@ function checkAll() {
   try {
     const lessonId = window.LESSON_ID || 1;
     localStorage.setItem(
-      "cnxh_score_bai_" + lessonId,
+      "lsd_score_bai_" + lessonId,
       JSON.stringify({ score: correct, total, pct, time: Date.now() })
     );
     if (typeof updateSavedScoreBadge === "function") {
@@ -2966,7 +2997,7 @@ function showScoreModal(correct, total, pct) {
   }
 
   const nextLessonUrl = "bai3.html";
-  const nextLessonText = "Bài 3: Dân chủ XHCN & Nhà nước →";
+  const nextLessonText = "Bài 3: Kháng chiến chống Pháp (1945 - 1954) →";
 
   modalBackdrop.innerHTML =
     '<div class="score-modal">' +
@@ -3123,7 +3154,7 @@ if (btnScrollTop) {
 function updateSavedScoreBadge() {
   try {
     const lessonId = window.LESSON_ID || 1;
-    const raw = localStorage.getItem("cnxh_score_bai_" + lessonId);
+    const raw = localStorage.getItem("lsd_score_bai_" + lessonId);
     const badge = document.getElementById("metaPrevScore");
     if (badge) {
       if (raw) {

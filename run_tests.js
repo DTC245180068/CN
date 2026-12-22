@@ -3,6 +3,18 @@ const vm = require('vm');
 
 let allPassed = true;
 
+// 0. Verify md/ folder contains all 6 LSĐ md files
+const mdFiles = fs.readdirSync('md').sort();
+const expectedMd = [1, 2, 3, 4, 5, 6].map(
+  (i) => `LỊCH SỬ ĐẢNG CỘNG SẢN VIỆT NAM - BÀI ${i}.md`
+);
+if (JSON.stringify(mdFiles) !== JSON.stringify(expectedMd)) {
+  console.error('FAIL: md/ contents mismatch. Got:', mdFiles);
+  allPassed = false;
+} else {
+  console.log('OK: md/ contains all 6 LSĐ Markdown files');
+}
+
 // 1. Verify index.html links
 const indexHtml = fs.readFileSync('index.html', 'utf8');
 const linkMatches = indexHtml.match(/href="([^"]+)"/g) || [];
@@ -19,10 +31,10 @@ links.forEach(l => {
   }
 });
 
-// 2. Verify all 6 lesson HTML files
-const expectedCounts = { 1: 41, 2: 40, 3: 40, 4: 45, 5: 42, 6: 27 };
+// 2. Verify all 6 unlocked lesson HTML files
+const expectedCounts = { 1: 44, 2: 44, 3: 44, 4: 45, 5: 44, 6: 29 };
 
-for (let i = 1; i <= 6; i++) {
+for (const i of [1, 2, 3, 4, 5, 6]) {
   const file = 'bai' + i + '.html';
   console.log('--- Testing ' + file + ' ---');
   if (!fs.existsSync(file)) {
@@ -31,6 +43,11 @@ for (let i = 1; i <= 6; i++) {
     continue;
   }
   const content = fs.readFileSync(file, 'utf8');
+  if (content.includes('dropdown-item locked') || content.includes('CHƯA MỞ KHÓA')) {
+    console.error('FAIL: ' + file + ' still contains locked marker!');
+    allPassed = false;
+  }
+
   const scriptMatch = content.match(/<script>([\s\S]*?)<\/script>/);
   if (!scriptMatch) {
     console.error('FAIL: No script tag in ' + file);
@@ -38,8 +55,7 @@ for (let i = 1; i <= 6; i++) {
     continue;
   }
   const scriptCode = scriptMatch[1];
-  
-  // Syntax check
+
   try {
     new vm.Script(scriptCode);
     console.log('OK: ' + file + ' script syntax valid');
@@ -49,7 +65,6 @@ for (let i = 1; i <= 6; i++) {
     continue;
   }
 
-  // Extract BANK
   const bankMatch = scriptCode.match(/const BANK = (\[[\s\S]*?\]);(?:\s*\n\s*(?:let|const|var|function))/);
   if (!bankMatch) {
     console.error('FAIL: BANK not matched in ' + file);
@@ -125,12 +140,11 @@ for (let i = 1; i <= 6; i++) {
     continue;
   }
 
-  // Test updateSavedScoreBadge
   if (typeof sandbox.updateSavedScoreBadge === 'function') {
     const metaPrevScoreEl = sandbox.document.getElementById('metaPrevScore');
-    lessonStore['cnxh_score_bai_' + i] = JSON.stringify({ score: 35, total: expectedCounts[i], pct: 85 });
+    lessonStore['lsd_score_bai_' + i] = JSON.stringify({ score: 25, total: expectedCounts[i], pct: 85 });
     sandbox.updateSavedScoreBadge();
-    if (metaPrevScoreEl && metaPrevScoreEl.textContent.includes('✓ Đã làm: 35/' + expectedCounts[i])) {
+    if (metaPrevScoreEl && metaPrevScoreEl.textContent.includes('✓ Đã làm: 25/' + expectedCounts[i])) {
       console.log('OK: ' + file + ' updateSavedScoreBadge correctly formats saved score');
     } else {
       console.error('FAIL: ' + file + ' updateSavedScoreBadge format mismatch: ' + (metaPrevScoreEl ? metaPrevScoreEl.textContent : 'null'));
@@ -138,7 +152,6 @@ for (let i = 1; i <= 6; i++) {
     }
   }
 
-  // Test each question type in isCorrect
   bank.forEach((q) => {
     let dummyCorrectAnswer = null;
     if (q.type === 'single') {
@@ -162,11 +175,8 @@ for (let i = 1; i <= 6; i++) {
       allPassed = false;
     }
 
-    // Test wrong answer
     let dummyWrongAnswer = null;
-    if (q.type === 'single') {
-      dummyWrongAnswer = ['WRONG_VALUE'];
-    } else if (q.type === 'multi') {
+    if (q.type === 'single' || q.type === 'multi') {
       dummyWrongAnswer = ['WRONG_VALUE'];
     } else if (q.type === 'tfset') {
       dummyWrongAnswer = q.statements.map(s => !s.answer);
@@ -184,7 +194,6 @@ for (let i = 1; i <= 6; i++) {
       allPassed = false;
     }
 
-    // Test hasAnswer helper: empty vs answered
     if (typeof sandbox.hasAnswer === 'function') {
       let emptyAns = null;
       let activeAns = null;
@@ -205,13 +214,11 @@ for (let i = 1; i <= 6; i++) {
         activeAns = { ...emptyAns, [firstGroup]: [q.groups[firstGroup][0]] };
       }
 
-      const emptyHas = sandbox.hasAnswer(q, emptyAns);
-      if (emptyHas !== false) {
-        console.error('FAIL in ' + file + ' Q' + q.id + ' (' + q.type + '): untouched/empty question returned hasAnswer=true!');
+      if (sandbox.hasAnswer(q, emptyAns) !== false) {
+        console.error('FAIL in ' + file + ' Q' + q.id + ' (' + q.type + '): empty question returned hasAnswer=true!');
         allPassed = false;
       }
-      const activeHas = sandbox.hasAnswer(q, activeAns);
-      if (activeHas !== true) {
+      if (sandbox.hasAnswer(q, activeAns) !== true) {
         console.error('FAIL in ' + file + ' Q' + q.id + ' (' + q.type + '): answered question returned hasAnswer=false!');
         allPassed = false;
       }
@@ -270,39 +277,34 @@ try {
     vm.createContext(indexSandbox);
     vm.runInContext(indexScriptMatch[1], indexSandbox);
 
-    // Initial state check
     indexSandbox.syncStudyProgress();
-    if (getEl('ready_tag_1').textContent !== '✓ SẴN SÀNG') {
+    if (getEl('ready_tag_1').textContent !== '✓ SẴN SÀNG' || getEl('ready_tag_4').textContent !== '✓ SẴN SÀNG') {
       console.error('FAIL: Initial ready tag mismatch');
       allPassed = false;
     } else {
-      console.log('OK: Initial state is SẴN SÀNG');
+      console.log('OK: Initial state is SẴN SÀNG for all lessons');
     }
 
-    // Complete Bai 1 check
-    store['cnxh_score_bai_1'] = JSON.stringify({ score: 38, total: 41, pct: 93 });
+    store['lsd_score_bai_1'] = JSON.stringify({ score: 42, total: 44, pct: 95 });
     indexSandbox.syncStudyProgress();
-    if (getEl('ready_tag_1').textContent !== '↻ LÀM LẠI' || !getEl('done_tag_1').textContent.includes('38/41')) {
+    if (getEl('ready_tag_1').textContent !== '↻ LÀM LẠI' || !getEl('done_tag_1').textContent.includes('42/44')) {
       console.error('FAIL: Completed lesson state mismatch');
       allPassed = false;
     } else {
-      console.log('OK: Completed lesson state changes to LÀM LẠI and shows exact score 38/41 (93%)');
+      console.log('OK: Completed lesson state changes to LÀM LẠI and shows exact score 42/44 (95%)');
     }
 
-    // Complete all 6 lessons check
-    const totals = { 1: 41, 2: 40, 3: 40, 4: 45, 5: 42, 6: 27 };
-    for (let i = 1; i <= 6; i++) {
-      store['cnxh_score_bai_' + i] = JSON.stringify({ score: totals[i], total: totals[i], pct: 100 });
+    for (const i of [1, 2, 3, 4, 5, 6]) {
+      store['lsd_score_bai_' + i] = JSON.stringify({ score: expectedCounts[i], total: expectedCounts[i], pct: 100 });
     }
     indexSandbox.syncStudyProgress();
-    if (getEl('kpiLessonsDone').textContent !== '6 / 6' || getEl('kpiQuestionsDone').textContent !== '235 / 235') {
-      console.error('FAIL: All lessons completed KPI mismatch');
+    if (getEl('kpiLessonsDone').textContent !== '6 / 6' || getEl('kpiQuestionsDone').textContent !== '250 / 250') {
+      console.error('FAIL: All lessons completed KPI mismatch:', getEl('kpiLessonsDone').textContent, getEl('kpiQuestionsDone').textContent);
       allPassed = false;
     } else {
-      console.log('OK: All 6 lessons completed correctly updates KPIs (6/6 lessons, 235/235 questions, 100% accuracy)');
+      console.log('OK: All 6 lessons completed correctly updates KPIs (6/6 lessons, 250/250 questions, 100% accuracy)');
     }
 
-    // Hero & Mid CTA text check
     if (!getEl('heroStartBtn').innerHTML.includes('ÔN TẬP LẠI BÀI 1') || !getEl('journeyMidCtaBtn').innerHTML.includes('ÔN TẬP LẠI BÀI 1')) {
       console.error('FAIL: CTA button text mismatch on all completed');
       allPassed = false;
@@ -310,7 +312,6 @@ try {
       console.log('OK: Hero CTA & Journey Mid CTA synchronized to ÔN TẬP LẠI BÀI 1');
     }
 
-    // Test Reset History Button Listener
     const clickListeners = getEl('resetHistoryBtn').listeners || {};
     if (clickListeners['click']) {
       clickListeners['click']();

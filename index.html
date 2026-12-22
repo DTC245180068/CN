@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ôn Thi KTHP - Chủ Nghĩa Xã Hội Khoa Học 2026</title>
+  <title>Ôn Thi KTHP - Lịch Sử Đảng Cộng Sản Việt Nam 2026</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -900,6 +900,45 @@
       color: var(--accent-hover);
     }
 
+    /* Locked Lesson Card State */
+    .lesson-journey-card.locked {
+      cursor: not-allowed;
+      opacity: 0.7;
+      filter: grayscale(0.45);
+      background: rgba(248, 250, 252, 0.85);
+      border-style: dashed;
+      border-color: rgba(148, 163, 184, 0.55);
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .lesson-journey-card.locked:hover {
+      transform: none;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .lesson-journey-card.locked .card-action-link {
+      color: var(--ink-muted);
+    }
+
+    .badge-state.state-locked {
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+    }
+
+    .chart-bar-item.locked {
+      cursor: not-allowed;
+      opacity: 0.6;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    .chart-bar-item.locked:hover {
+      background: transparent;
+    }
+
     /* Prominent Journey Midpoint CTA Node */
     .journey-mid-cta-node {
       display: flex;
@@ -1601,10 +1640,10 @@
     <nav class="nav-glass-bar" id="navbar">
       <!-- Logo Left -->
       <a href="index.html" class="logo-link">
-        <div class="logo-icon-box">KH</div>
+        <div class="logo-icon-box">Đ</div>
         <div class="logo-text-col">
-          <span class="logo-main-title">CNXH - KH</span>
-          <span class="logo-sub-title">Chủ Nghĩa Xã Hội Khoa Học</span>
+          <span class="logo-main-title">LSĐ - CSVN</span>
+          <span class="logo-sub-title">Lịch Sử Đảng Cộng Sản Việt Nam</span>
         </div>
       </a>
 
@@ -1663,12 +1702,12 @@
           <div class="feature-glass-node">
             <div class="feature-icon-bubble">📚</div>
             <div class="feature-node-title">6 Bài học trọng tâm</div>
-            <div class="feature-node-sub">Hệ thống hóa toàn bộ lý luận & thực tiễn chuẩn KTHP</div>
+            <div class="feature-node-sub">Hệ thống hóa toàn bộ kiến thức Lịch sử Đảng chuẩn KTHP</div>
           </div>
           <!-- Node 2 -->
           <div class="feature-glass-node">
             <div class="feature-icon-bubble">📝</div>
-            <div class="feature-node-title">235 Câu hỏi ôn tập</div>
+            <div class="feature-node-title">250 Câu hỏi ôn tập</div>
             <div class="feature-node-sub">Trắc nghiệm, Đúng/Sai & Bài tập kéo thả tương tác cao</div>
           </div>
           <!-- Node 3 -->
@@ -1693,11 +1732,10 @@
         <div>
           <span class="sec-badge-kicker">HÀNH TRÌNH CHINH PHỤC ĐIỂM CAO</span>
           <h2 class="sec-main-heading">Lộ trình học tập cá nhân</h2>
-          <p class="sec-desc-lead">Hệ thống 6 chuyên đề trọng tâm được sắp xếp khoa học, tự do luyện tập và theo dõi
-            tiến độ thực tế.</p>
+          <p class="sec-desc-lead">Hệ thống 6 chuyên đề Lịch sử Đảng Cộng sản Việt Nam được sắp xếp theo tiến trình lịch sử, tự do luyện tập và theo dõi tiến độ thực tế.</p>
         </div>
         <div style="font-size: 13px; font-weight: 700; color: var(--accent-primary);">
-          Tổng cộng: 235 câu hỏi • 6 Chuyên đề
+          Tổng cộng: 250 câu hỏi • 6 Chuyên đề
         </div>
       </div>
 
@@ -1738,12 +1776,12 @@
                 <span class="badge-state state-ready" id="ready_tag_1">✓ SẴN SÀNG</span>
                 <span class="badge-state state-done" id="done_tag_1" style="display: none;">ĐÃ LÀM</span>
               </div>
-              <h3 class="lesson-card-title">Bài 1: Nhập môn CNXH-KH & Sứ mệnh của GCCN</h3>
+              <h3 class="lesson-card-title">Bài 1: Nhập môn & Đảng Cộng sản Việt Nam ra đời (1930)</h3>
               <p class="lesson-card-desc">
-                Sự ra đời, phát triển của CNXH-KH; nội dung, đặc điểm sứ mệnh lịch sử của giai cấp công nhân Việt Nam.
+                Đối tượng, chức năng, nhiệm vụ, phương pháp nghiên cứu Lịch sử Đảng; quá trình thành lập Đảng và Cương lĩnh chính trị đầu tiên (2/1930).
               </p>
               <div class="lesson-card-footer">
-                <span class="card-qcount-badge">41 câu hỏi</span>
+                <span class="card-qcount-badge">44 câu hỏi</span>
                 <span>•</span>
                 <span>Trắc nghiệm & Kéo thả</span>
               </div>
@@ -1757,7 +1795,7 @@
                   <path class="circular-progress-ring" id="ring_bai1"
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                 </svg>
-                <span class="circular-text-count" id="count_bai1">0/41</span>
+                <span class="circular-text-count" id="count_bai1">0/44</span>
               </div>
               <span class="card-action-link" id="action_bai1">Làm bài ngay →</span>
             </div>
@@ -1786,15 +1824,14 @@
                 <span class="badge-state state-ready" id="ready_tag_2">✓ SẴN SÀNG</span>
                 <span class="badge-state state-done" id="done_tag_2" style="display: none;">ĐÃ LÀM</span>
               </div>
-              <h3 class="lesson-card-title">Bài 2: Chủ nghĩa xã hội & Thời kỳ quá độ lên CNXH</h3>
+              <h3 class="lesson-card-title">Bài 2: Đảng lãnh đạo đấu tranh giành chính quyền (1930 - 1945)</h3>
               <p class="lesson-card-desc">
-                Bản chất, đặc trưng của CNXH; tính tất yếu của thời kỳ quá độ và con đường bỏ qua chế độ TBCN ở Việt
-                Nam.
+                Luận cương chính trị (10/1930), phong trào cách mạng 1930–1939, chủ trương chuyển hướng chiến lược (1939–1941) và Cách mạng Tháng Tám 1945.
               </p>
               <div class="lesson-card-footer">
-                <span class="card-qcount-badge">40 câu hỏi</span>
+                <span class="card-qcount-badge">44 câu hỏi</span>
                 <span>•</span>
-                <span>Trắc nghiệm & Kéo thả</span>
+                <span>Trắc nghiệm, Đúng/Sai & Kéo thả</span>
               </div>
             </div>
 
@@ -1806,7 +1843,7 @@
                   <path class="circular-progress-ring" id="ring_bai2" style="stroke: #7c3aed;"
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                 </svg>
-                <span class="circular-text-count" id="count_bai2">0/40</span>
+                <span class="circular-text-count" id="count_bai2">0/44</span>
               </div>
               <span class="card-action-link" id="action_bai2">Làm bài ngay →</span>
             </div>
@@ -1834,15 +1871,14 @@
                 <span class="badge-state state-ready" id="ready_tag_3">✓ SẴN SÀNG</span>
                 <span class="badge-state state-done" id="done_tag_3" style="display: none;">ĐÃ LÀM</span>
               </div>
-              <h3 class="lesson-card-title">Bài 3: Dân chủ XHCN & Nhà nước XHCN</h3>
+              <h3 class="lesson-card-title">Bài 3: Kháng chiến chống thực dân Pháp (1945 - 1954)</h3>
               <p class="lesson-card-desc">
-                Bản chất nền dân chủ XHCN; chức năng của Nhà nước XHCN và xây dựng Nhà nước pháp quyền XHCN tại Việt
-                Nam.
+                Xây dựng, bảo vệ chính quyền cách mạng (1945–1946); đường lối kháng chiến toàn quốc; Đại hội II (1951) và chiến thắng Điện Biên Phủ (1954).
               </p>
               <div class="lesson-card-footer">
-                <span class="card-qcount-badge">40 câu hỏi</span>
+                <span class="card-qcount-badge">44 câu hỏi</span>
                 <span>•</span>
-                <span>Trắc nghiệm & Kéo thả</span>
+                <span>Trắc nghiệm, Đúng/Sai & Kéo thả</span>
               </div>
             </div>
 
@@ -1854,7 +1890,7 @@
                   <path class="circular-progress-ring" id="ring_bai3" style="stroke: #0284c7;"
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                 </svg>
-                <span class="circular-text-count" id="count_bai3">0/40</span>
+                <span class="circular-text-count" id="count_bai3">0/44</span>
               </div>
               <span class="card-action-link" id="action_bai3">Làm bài ngay →</span>
             </div>
@@ -1866,7 +1902,7 @@
           <div class="cta-glass-banner">
             <div class="cta-banner-text">
               <h3>🚀 Tăng Tốc Ôn Tập KTHP 2026</h3>
-              <p>Thực hành liên tục giúp củng cố kiến thức lý luận và phản xạ chọn đáp án chính xác.</p>
+              <p>Thực hành liên tục giúp củng cố kiến thức lịch sử và phản xạ chọn đáp án chính xác.</p>
             </div>
             <a href="bai1.html" class="btn-cta-big-pulse" id="journeyMidCtaBtn">
               <span>BẮT ĐẦU ÔN TẬP NGAY!</span>
@@ -1879,13 +1915,11 @@
           <a href="bai4.html" class="lesson-journey-card" id="card_bai4" style="--card-accent: #059669;">
             <div class="card-visual-column">
               <div class="card-motif-box">
-                <!-- Alliance Shield & Network Motif -->
                 <svg viewBox="0 0 48 48" fill="none">
                   <circle cx="16" cy="18" r="5" fill="#a7f3d0" stroke="#059669" stroke-width="2" />
                   <circle cx="32" cy="18" r="5" fill="#a7f3d0" stroke="#059669" stroke-width="2" />
                   <circle cx="24" cy="32" r="5" fill="#34d399" stroke="#059669" stroke-width="2" />
-                  <path d="M16 18L32 18M16 18L24 32M32 18L24 32" stroke="#059669" stroke-width="2.5"
-                    stroke-linecap="round" />
+                  <path d="M16 18L32 18M16 18L24 32M32 18L24 32" stroke="#059669" stroke-width="2.5" stroke-linecap="round" />
                 </svg>
               </div>
               <span class="card-order-badge" style="background: #065f46;">BÀI 04</span>
@@ -1896,15 +1930,14 @@
                 <span class="badge-state state-ready" id="ready_tag_4">✓ SẴN SÀNG</span>
                 <span class="badge-state state-done" id="done_tag_4" style="display: none;">ĐÃ LÀM</span>
               </div>
-              <h3 class="lesson-card-title">Bài 4: Cơ cấu xã hội - giai cấp & Liên minh giai cấp</h3>
+              <h3 class="lesson-card-title">Bài 4: Xây dựng CNXH & Kháng chiến chống Mỹ (1954 - 1975)</h3>
               <p class="lesson-card-desc">
-                Sự biến đổi cơ cấu xã hội - giai cấp trong thời kỳ quá độ; nội dung và phương hướng xây dựng khối liên
-                minh.
+                Hiệp định Giơnevơ, Đại hội III (1960), phong trào Đồng Khởi, chi viện miền Nam và cuộc Tổng tiến công nổi dậy mùa Xuân 1975.
               </p>
               <div class="lesson-card-footer">
                 <span class="card-qcount-badge">45 câu hỏi</span>
                 <span>•</span>
-                <span>Trắc nghiệm & Kéo thả</span>
+                <span>Trắc nghiệm, Đúng/Sai & Kéo thả</span>
               </div>
             </div>
 
@@ -1928,7 +1961,6 @@
           <a href="bai5.html" class="lesson-journey-card" id="card_bai5" style="--card-accent: #d97706;">
             <div class="card-visual-column">
               <div class="card-motif-box">
-                <!-- Unity Globe & Cultural Motif -->
                 <svg viewBox="0 0 48 48" fill="none">
                   <circle cx="24" cy="24" r="16" stroke="#d97706" stroke-width="2.5" />
                   <ellipse cx="24" cy="24" rx="8" ry="16" stroke="#d97706" stroke-width="2" />
@@ -1944,15 +1976,14 @@
                 <span class="badge-state state-ready" id="ready_tag_5">✓ SẴN SÀNG</span>
                 <span class="badge-state state-done" id="done_tag_5" style="display: none;">ĐÃ LÀM</span>
               </div>
-              <h3 class="lesson-card-title">Bài 5: Vấn đề Dân tộc và Tôn giáo trong thời kỳ quá độ</h3>
+              <h3 class="lesson-card-title">Bài 5: Xây dựng CNXH & Bảo vệ Tổ quốc (1975 - 1986)</h3>
               <p class="lesson-card-desc">
-                Cương lĩnh dân tộc của V.I.Lênin; bản chất tôn giáo, chính sách dân tộc và tôn giáo của Đảng và Nhà nước
-                Việt Nam.
+                Thống nhất đất nước về mặt Nhà nước (1976), Đại hội IV, Đại hội V, kế hoạch 5 năm và những bước đột phá đổi mới kinh tế trước 1986.
               </p>
               <div class="lesson-card-footer">
-                <span class="card-qcount-badge">42 câu hỏi</span>
+                <span class="card-qcount-badge">44 câu hỏi</span>
                 <span>•</span>
-                <span>Trắc nghiệm & Kéo thả</span>
+                <span>Trắc nghiệm, Đúng/Sai & Kéo thả</span>
               </div>
             </div>
 
@@ -1964,22 +1995,20 @@
                   <path class="circular-progress-ring" id="ring_bai5" style="stroke: #d97706;"
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                 </svg>
-                <span class="circular-text-count" id="count_bai5">0/42</span>
+                <span class="circular-text-count" id="count_bai5">0/44</span>
               </div>
               <span class="card-action-link" id="action_bai5">Làm bài ngay →</span>
             </div>
           </a>
         </div>
 
-        <!-- BÀI 6 (Asymmetric Right / Center Finish) -->
+        <!-- BÀI 6 (Asymmetric Right) -->
         <div class="journey-step-row align-right">
           <a href="bai6.html" class="lesson-journey-card" id="card_bai6" style="--card-accent: #e11d48;">
             <div class="card-visual-column">
               <div class="card-motif-box">
-                <!-- Warm Hearth / Family Home Motif -->
                 <svg viewBox="0 0 48 48" fill="none">
-                  <path d="M12 24L24 14L36 24V36H12V24Z" fill="#ffe4e6" stroke="#e11d48" stroke-width="2.5"
-                    stroke-linejoin="round" />
+                  <path d="M12 24L24 14L36 24V36H12V24Z" fill="#ffe4e6" stroke="#e11d48" stroke-width="2.5" stroke-linejoin="round" />
                   <path d="M21 36V28H27V36" fill="#e11d48" />
                   <path d="M24 10L27 12.5" stroke="#e11d48" stroke-width="2.5" stroke-linecap="round" />
                   <circle cx="24" cy="22" r="2.5" fill="#e11d48" />
@@ -1993,15 +2022,14 @@
                 <span class="badge-state state-ready" id="ready_tag_6">✓ SẴN SÀNG</span>
                 <span class="badge-state state-done" id="done_tag_6" style="display: none;">ĐÃ LÀM</span>
               </div>
-              <h3 class="lesson-card-title">Bài 6: Xây dựng gia đình trong thời kỳ quá độ lên CNXH</h3>
+              <h3 class="lesson-card-title">Bài 6: Đảng lãnh đạo công cuộc Đổi mới (1986 - nay)</h3>
               <p class="lesson-card-desc">
-                Khái niệm, vị trí, chức năng của gia đình; các mối quan hệ cơ bản và xu hướng biến đổi gia đình Việt Nam
-                hiện nay.
+                Đường lối Đổi mới từ Đại hội VI (1986), Cương lĩnh 1991 & 2011, công nghiệp hóa hiện đại hóa và các kỳ Đại hội đến Đại hội XIII.
               </p>
               <div class="lesson-card-footer">
-                <span class="card-qcount-badge">27 câu hỏi</span>
+                <span class="card-qcount-badge">29 câu hỏi</span>
                 <span>•</span>
-                <span>Trắc nghiệm & Kéo thả</span>
+                <span>Trắc nghiệm</span>
               </div>
             </div>
 
@@ -2013,7 +2041,7 @@
                   <path class="circular-progress-ring" id="ring_bai6" style="stroke: #e11d48;"
                     d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                 </svg>
-                <span class="circular-text-count" id="count_bai6">0/27</span>
+                <span class="circular-text-count" id="count_bai6">0/29</span>
               </div>
               <span class="card-action-link" id="action_bai6">Làm bài ngay →</span>
             </div>
@@ -2056,7 +2084,7 @@
             <div class="kpi-icon-circle">📝</div>
             <div>
               <div class="kpi-label">Câu hỏi đã làm</div>
-              <div class="kpi-value" id="kpiQuestionsDone">0 / 235</div>
+              <div class="kpi-value" id="kpiQuestionsDone">0 / 250</div>
               <div class="kpi-foot-sub" id="kpiQuestionsPct">0% ngân hàng câu hỏi</div>
             </div>
           </div>
@@ -2082,29 +2110,29 @@
           <div class="chart-bars-wrap">
             <!-- Bar 1 -->
             <a href="bai1.html" class="chart-bar-item" id="bar_bai1">
-              <span class="chart-bar-label">Bài 1 (41c)</span>
+              <span class="chart-bar-label">Bài 1 (44c)</span>
               <div class="chart-track">
                 <div class="chart-fill" id="fill_bai1"></div>
               </div>
-              <span class="chart-bar-score" id="score_text_1">0/41 (0%)</span>
+              <span class="chart-bar-score" id="score_text_1">0/44 (0%)</span>
             </a>
 
             <!-- Bar 2 -->
             <a href="bai2.html" class="chart-bar-item" id="bar_bai2">
-              <span class="chart-bar-label">Bài 2 (40c)</span>
+              <span class="chart-bar-label">Bài 2 (44c)</span>
               <div class="chart-track">
                 <div class="chart-fill" id="fill_bai2"></div>
               </div>
-              <span class="chart-bar-score" id="score_text_2">0/40 (0%)</span>
+              <span class="chart-bar-score" id="score_text_2">0/44 (0%)</span>
             </a>
 
             <!-- Bar 3 -->
             <a href="bai3.html" class="chart-bar-item" id="bar_bai3">
-              <span class="chart-bar-label">Bài 3 (40c)</span>
+              <span class="chart-bar-label">Bài 3 (44c)</span>
               <div class="chart-track">
                 <div class="chart-fill" id="fill_bai3"></div>
               </div>
-              <span class="chart-bar-score" id="score_text_3">0/40 (0%)</span>
+              <span class="chart-bar-score" id="score_text_3">0/44 (0%)</span>
             </a>
 
             <!-- Bar 4 -->
@@ -2118,20 +2146,20 @@
 
             <!-- Bar 5 -->
             <a href="bai5.html" class="chart-bar-item" id="bar_bai5">
-              <span class="chart-bar-label">Bài 5 (42c)</span>
+              <span class="chart-bar-label">Bài 5 (44c)</span>
               <div class="chart-track">
                 <div class="chart-fill" id="fill_bai5"></div>
               </div>
-              <span class="chart-bar-score" id="score_text_5">0/42 (0%)</span>
+              <span class="chart-bar-score" id="score_text_5">0/44 (0%)</span>
             </a>
 
             <!-- Bar 6 -->
             <a href="bai6.html" class="chart-bar-item" id="bar_bai6">
-              <span class="chart-bar-label">Bài 6 (27c)</span>
+              <span class="chart-bar-label">Bài 6 (29c)</span>
               <div class="chart-track">
                 <div class="chart-fill" id="fill_bai6"></div>
               </div>
-              <span class="chart-bar-score" id="score_text_6">0/27 (0%)</span>
+              <span class="chart-bar-score" id="score_text_6">0/29 (0%)</span>
             </a>
           </div>
         </div>
@@ -2185,27 +2213,28 @@
   <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
-      <div class="footer-brand">Hệ Thống Ôn Thi Trắc Nghiệm KTHP - Chủ Nghĩa Xã Hội Khoa Học</div>
+      <div class="footer-brand">Hệ Thống Ôn Thi Trắc Nghiệm KTHP - Lịch Sử Đảng Cộng Sản Việt Nam</div>
       <div class="footer-sub">
         Thiết kế giao diện Xanh Xám dịu mắt & tương thích hoàn hảo trên máy tính lẫn di động
       </div>
       <div class="footer-copy">
-        © 2026 Cổng Ôn Thi Trực Tuyến KTHP. Dành cho sinh viên ôn luyện học phần CNXH-KH.
+        © 2026 Cổng Ôn Thi Trực Tuyến KTHP. Dành cho sinh viên ôn luyện học phần Lịch sử Đảng Cộng sản Việt Nam.
       </div>
     </div>
   </footer>
 
   <!-- INTERACTIVE JAVASCRIPT LOGIC -->
   <script>
+    const UNLOCKED_LESSONS = [1, 2, 3, 4, 5, 6];
     const TOTAL_QUESTIONS_MAP = {
-      1: 41,
-      2: 40,
-      3: 40,
+      1: 44,
+      2: 44,
+      3: 44,
       4: 45,
-      5: 42,
-      6: 27
+      5: 44,
+      6: 29
     };
-    const GRAND_TOTAL_QUESTIONS = 235;
+    const GRAND_TOTAL_QUESTIONS = 250;
 
     // Handle navbar scroll effect
     const navbarEl = document.getElementById("navbar");
@@ -2226,17 +2255,18 @@
       let completedLessonsCount = 0;
       let totalQuestionsAnswered = 0;
       let totalQuestionsCorrect = 0;
-      let firstUnfinishedLesson = 1;
+      let firstUnfinishedLesson = UNLOCKED_LESSONS[0];
       let foundUnfinished = false;
+      const totalUnlocked = UNLOCKED_LESSONS.length;
 
-      for (let i = 1; i <= 6; i++) {
+      for (const i of UNLOCKED_LESSONS) {
         const totalQ = TOTAL_QUESTIONS_MAP[i];
         let score = 0;
         let pct = 0;
         let isDone = false;
 
         try {
-          const raw = localStorage.getItem("cnxh_score_bai_" + i);
+          const raw = localStorage.getItem("lsd_score_bai_" + i);
           if (raw) {
             const data = JSON.parse(raw);
             if (data && typeof data.score === "number") {
@@ -2322,9 +2352,11 @@
       const kpiAccuracyNote = document.getElementById("kpiAccuracyNote");
 
       if (kpiLessonsDone) {
-        kpiLessonsDone.textContent = `${completedLessonsCount} / 6`;
-        const lPct = Math.round((completedLessonsCount / 6) * 100);
-        kpiLessonsPct.textContent = completedLessonsCount === 6 ? "Đã hoàn thành tất cả bài!" : `Đã hoàn thành ${lPct}% lộ trình`;
+        kpiLessonsDone.textContent = `${completedLessonsCount} / ${totalUnlocked}`;
+        const lPct = Math.round((completedLessonsCount / totalUnlocked) * 100);
+        kpiLessonsPct.textContent = completedLessonsCount === totalUnlocked
+          ? "Đã hoàn thành tất cả bài!"
+          : `Đã hoàn thành ${lPct}% lộ trình`;
       }
 
       if (kpiQuestionsDone) {
@@ -2338,7 +2370,7 @@
           const accRate = Math.round((totalQuestionsCorrect / totalQuestionsAnswered) * 100);
           kpiAccuracyRate.textContent = `${accRate}%`;
           if (accRate >= 90) {
-            kpiAccuracyNote.textContent = "Xuất sắc! Nắm rất chắc lý luận";
+            kpiAccuracyNote.textContent = "Xuất sắc! Nắm rất chắc kiến thức";
             kpiAccuracyNote.style.color = "#059669";
           } else if (accRate >= 70) {
             kpiAccuracyNote.textContent = "Khá tốt! Ôn thêm để đạt điểm 10";
@@ -2354,17 +2386,17 @@
         }
       }
 
-      // Update Hero Primary CTA to point to the next unfinished lesson
+      // Update Hero Primary CTA to point to the next unfinished unlocked lesson
       const heroStartBtn = document.getElementById("heroStartBtn");
       const journeyMidCtaBtn = document.getElementById("journeyMidCtaBtn");
-      const targetLesson = foundUnfinished ? firstUnfinishedLesson : 1;
+      const targetLesson = foundUnfinished ? firstUnfinishedLesson : UNLOCKED_LESSONS[0];
       const targetUrl = `bai${targetLesson}.html`;
 
       if (heroStartBtn) {
         heroStartBtn.href = targetUrl;
         if (completedLessonsCount > 0 && foundUnfinished) {
           heroStartBtn.innerHTML = `<span>⚡ TIẾP TỤC BÀI ${targetLesson} →</span>`;
-        } else if (completedLessonsCount === 6) {
+        } else if (completedLessonsCount === totalUnlocked) {
           heroStartBtn.innerHTML = `<span>⚡ ÔN TẬP LẠI BÀI 1 →</span>`;
         } else {
           heroStartBtn.innerHTML = `<span>⚡ BẮT ĐẦU ÔN TẬP NGAY!</span>`;
@@ -2375,7 +2407,7 @@
         journeyMidCtaBtn.href = targetUrl;
         if (completedLessonsCount > 0 && foundUnfinished) {
           journeyMidCtaBtn.innerHTML = `<span>⚡ TIẾP TỤC BÀI ${targetLesson} →</span>`;
-        } else if (completedLessonsCount === 6) {
+        } else if (completedLessonsCount === totalUnlocked) {
           journeyMidCtaBtn.innerHTML = `<span>⚡ ÔN TẬP LẠI BÀI 1 →</span>`;
         } else {
           journeyMidCtaBtn.innerHTML = `<span>BẮT ĐẦU ÔN TẬP NGAY!</span>`;
@@ -2388,8 +2420,8 @@
     if (resetBtn) {
       resetBtn.addEventListener("click", () => {
         if (confirm("Bạn có chắc chắn muốn đặt lại toàn bộ lịch sử điểm số và tiến độ ôn tập?")) {
-          for (let i = 1; i <= 6; i++) {
-            localStorage.removeItem("cnxh_score_bai_" + i);
+          for (const i of UNLOCKED_LESSONS) {
+            localStorage.removeItem("lsd_score_bai_" + i);
           }
           syncStudyProgress();
           alert("Đã đặt lại tiến độ thành công!");
