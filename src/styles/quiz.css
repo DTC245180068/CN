@@ -143,19 +143,13 @@
 
 /* Main 2-column quiz layout */
 .quiz-layout-wrap {
-  max-width: 1120px;
+  max-width: 960px;
   width: 100%;
-  margin: 0 auto 28px;
+  margin: 0 auto 24px;
   padding: 0 20px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 22px;
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
-}
-
-.quiz-layout-wrap.matrix-hidden {
-  grid-template-columns: minmax(0, 820px);
-  justify-content: center;
 }
 
 .quiz-card-col {
@@ -296,6 +290,13 @@
   display: flex;
   align-items: center;
   gap: 6px;
+  flex-wrap: wrap;
+}
+
+.qcard-right-tools .quiz-tool-btn {
+  padding: 6px 11px;
+  font-size: 12.5px;
+  gap: 5px;
 }
 
 .btn-card-tool {
@@ -746,16 +747,47 @@
   font-weight: 700;
 }
 
-/* Matrix Sidebar */
-.matrix-box-card {
+/* Matrix Modal */
+.matrix-modal-card {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
-  padding: 18px;
-  box-shadow: var(--shadow-card);
-  height: 520px;
+  padding: 20px;
+  box-shadow: var(--shadow-modal);
+  width: 100%;
+  max-width: 440px;
   display: flex;
   flex-direction: column;
+}
+
+.matrix-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.matrix-allkey-btn {
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.matrix-close-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--ink-muted);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.matrix-close-btn:hover {
+  background: var(--bg-muted);
+  color: var(--ink-primary);
 }
 
 .matrix-card-header {
@@ -776,23 +808,10 @@
   gap: 7px;
 }
 
-.matrix-tools-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 6px;
-  margin-bottom: 10px;
-  flex-shrink: 0;
-}
-
-.matrix-tool-btn {
-  width: 100%;
-  justify-content: center;
-  padding: 6px 8px;
-  font-size: 12.5px;
-}
-
-.matrix-tools-grid .nav-dropdown-wrap {
-  width: 100%;
+.matrix-grid-area.matrix-modal-grid {
+  grid-template-columns: repeat(6, 1fr);
+  max-height: 290px;
+  flex: none;
 }
 
 .matrix-status-pill {
@@ -965,7 +984,7 @@
 
 /* Lesson Bottom Nav */
 .lesson-bottom-nav {
-  max-width: 1120px;
+  max-width: 960px;
   margin: 0 auto 28px;
   padding: 0 20px;
   width: 100%;
@@ -1012,62 +1031,18 @@
 }
 
 @media (max-width: 960px) {
-  .quiz-layout-wrap {
-    grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .quiz-sidebar-col {
-    position: static;
-  }
-
   .card.quiz-card {
     height: auto;
     min-height: 440px;
   }
-
-  .matrix-box-card {
-    height: auto;
-  }
-
-  .matrix-grid-area {
-    grid-template-columns: repeat(8, 1fr);
-    max-height: 200px;
-    flex: none;
-  }
 }
 
 @media (max-width: 720px) {
-  .quiz-nav-actions {
-    display: none;
-  }
-
-  .quiz-nav-actions.mobile-open {
-    display: flex;
-    position: absolute;
-    top: calc(100% + 6px);
-    left: 14px;
-    right: 14px;
-    background: var(--bg-surface);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-md);
-    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.14);
-    flex-direction: column;
-    padding: 10px;
-    gap: 4px;
-    z-index: 1000;
-  }
-
-  .quiz-nav-actions.mobile-open .quiz-tool-btn {
-    width: 100%;
-    justify-content: flex-start;
-  }
-
   .nav-lesson-title {
     max-width: 135px;
   }
 
-  .matrix-grid-area {
+  .matrix-grid-area.matrix-modal-grid {
     grid-template-columns: repeat(5, 1fr);
   }
 
